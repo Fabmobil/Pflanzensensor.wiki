@@ -1,0 +1,58 @@
+# Software des Pflanzensensors aktualisieren
+
+Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#arduino-ide) oder mit dem [Platform.io Plugin in VSCode](Update#vscode-und-platformio) aktualisiert werden. Diese Seite erklärt, wie es funktioniert.
+
+----
+
+## Arduino IDE
+
+### Entwicklungsumgebung vorbereiten
+
+- [Arduino IDE](https://www.arduino.cc/en/software) herunterladen, installieren und starten
+- `Datei` und `Voreinstellungen` auswählen
+- unter `Zusätzliche Boardverwalter-URLs` folgende URL eintragen: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+- unter `Werkzeuge` erst `Board: Arduino Uno` und dann `Boardverwalter..` wählen
+- in der Suchleiste `esp8266` eingeben und das `esp8266` Board instalieren (dauert ein wenig .. )
+- Boardverwalter schließen
+- unter `Werkzeuge` erst `Board: Arduino Uno` dann `ESP8266 Boards` und dann `Generic ESP8266 Module` auswählen
+- Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
+- `Pflanzensensor.ino` im `Pflanzensensor`-Verzeichnis in der Arduino IDE öffnen 
+
+### Anpassungen vornehmen
+
+- die `Configuration.h`-Datei in der Arduino IDE öffnen und die Einstellungen überprüfen:
+ - Module entsprechend (de)aktivieren
+ - WLAN Einstellungen (SSID und Passwort)
+
+### Kompilieren und hochladen
+
+- Pflanzensensor per USB an den PC anschließen
+- in der Arduino IDE unter `Werkzeuge` und `Port` den richtigen Port auswählen
+- in der Arduino IDE den Hochladen Button klicken
+
+----
+
+## VSCode und platform.io
+
+### Entwicklungsumgebung vorbereiten
+
+- [VSCode](https://code.visualstudio.com/Download) herunterladen, installieren und öffnen
+- Im Erweiterungsmanager folgende Erweiterungen suchen und installieren:
+  - PlatformIO IDE (dauert ein wenig und danach muss VSCode 1x neu gestartet werden)
+  - C/C++
+- Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
+- Das entpackte Verzeichnis im VSCode öffnen
+
+### Anpassungen vornehmen
+
+- die `Configuration.h`-Datei in VSCode öffnen und die Einstellungen überprüfen:
+ - Module entsprechend (de)aktivieren
+ - WLAN Einstellungen (SSID und Passwort)
+
+### Kompilieren und hochladen
+
+- Pflanzensensor per USB an den PC anschließen
+- in VSCode den PlatformIO-Tab öffnen
+- Unter `Project Tasks` den `Default`-Ordner öffnen und `Upload` klicken
+
+
