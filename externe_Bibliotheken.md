@@ -4,6 +4,7 @@ Folgende Bibliotheken werden verwendet und müssen ggfs. in der Arduino IDE heru
 
 | Modulname | Bibliothek(en) |
 |-----------|----------------|
+| immer | [Preferences](https://github.com/vshymanskyy/Preferences)
 | Bodenfeuchte | keine externen Bibliotheken |
 | DHT | [DHT sensor library](https://github.com/adafruit/DHT-sensor-library), [Adafruit Unified Sensor](https://github.com/adafruit/Adafruit_Sensor) |
 | Display | [Adafruit BusIO](https://github.com/adafruit/Adafruit_BusIO), [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library), [Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306) |
