@@ -27,14 +27,15 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 
 ### Kompilieren und hochladen
 
+- Pflanzensensor per USB an den PC anschließen
+- in der Arduino IDE unter `Werkzeuge` und `Port` den richtigen Port auswählen
+
 #### Datenpartition erstellen und hochladen
 
 - `Werkzeuge` öffnen und `ESP8266 LittleFS Data Upload` wählen
 
 #### Programm kompilieren und hochladen
 
-- Pflanzensensor per USB an den PC anschließen
-- in der Arduino IDE unter `Werkzeuge` und `Port` den richtigen Port auswählen
 - in der Arduino IDE den Hochladen Button klicken
 
 ----
