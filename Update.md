@@ -10,11 +10,12 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 
 - [Arduino IDE](https://www.arduino.cc/en/software) herunterladen, installieren und starten
 - `Datei` und `Voreinstellungen` auswählen
-- unter `Zusätzliche Boardverwalter-URLs` folgende URL eintragen: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+  - den Sketchbook-Speicherort öffnen, dort ein `tools`-Unterverzeichnis erstellen und dort hinein dieses [.zip-File](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin/releases/download/2.6.0/ESP8266LittleFS-2.6.0.zip) entpacken,
+  - unter `Zusätzliche Boardverwalter-URLs` folgende URL eintragen: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 - unter `Werkzeuge` erst `Board: Arduino Uno` und dann `Boardverwalter..` wählen
 - in der Suchleiste `esp8266` eingeben und das `esp8266` Board instalieren (dauert ein wenig .. )
 - Boardverwalter schließen
-- unter `Werkzeuge` erst `Board: Arduino Uno` dann `ESP8266 Boards` und dann `Generic ESP8266 Module` auswählen
+- unter `Werkzeuge` erst `Board: Arduino Uno` dann `ESP8266 Boards` und dann `LOLIN(WEMOS) D1 R2 & mini` auswählen
 - Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
 - `Pflanzensensor.ino` im `Pflanzensensor`-Verzeichnis in der Arduino IDE öffnen 
 
