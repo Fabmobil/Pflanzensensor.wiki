@@ -16,6 +16,13 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 - in der Suchleiste `esp8266` eingeben und das `esp8266` Board instalieren (dauert ein wenig .. )
 - Boardverwalter schließen
 - unter `Werkzeuge` erst `Board: Arduino Uno` dann `ESP8266 Boards` und dann `LOLIN(WEMOS) D1 R2 & mini` auswählen
+- unter `Werkzeuge` `Bibliotheken verwalten` auswählen und folgende Bibliotheken installieren:
+  - `Preferences` von `Volodymyr Shymanskyy`
+  - `DHT sensor library` von `Adafruit`
+  - `Adafruit Unified Sensor` von `Adafruit`
+  - `Adafruit BusIO` von `Adafruit`
+  - `Adafruit GFX Library` von `Adafruit`
+  - `Adafruit SSD1306` von `Adafruit`  
 - Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
 - `Pflanzensensor.ino` im `Pflanzensensor`-Verzeichnis in der Arduino IDE öffnen 
 
