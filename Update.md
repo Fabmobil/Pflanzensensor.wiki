@@ -8,6 +8,9 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 
 ### Entwicklungsumgebung vorbereiten
 
+[!warning]
+Der Pflanzensensor benötigt LittleFS. Dieses wird von der ArduinoIDE in Version >= 2 nicht unterstützt, von der ArduinoIDE in Versionen <2 schon.
+
 - [Arduino IDE](https://www.arduino.cc/en/software) herunterladen, installieren und starten
 - `Datei` und `Voreinstellungen` auswählen
   - den Sketchbook-Speicherort öffnen, dort ein `tools`-Unterverzeichnis erstellen und dort hinein dieses [.zip-File](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin/releases/download/2.6.0/ESP8266LittleFS-2.6.0.zip) entpacken,
