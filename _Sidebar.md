@@ -1,3 +1,5 @@
+- [[Webinterface]]
+- [[Serielle Schnittstelle]]
 - [[Quellcode|Quellcode]]
   - [[Erklärungen|Erklaerungen]]
     - [[Configuration.h]]
