@@ -1,1 +1,1 @@
-💜 [Fabmobil](https://www.fabmobil.org) 💜 [Silicon Saxony](https://silicon-saxony.de) 💜 [Bosch](https://www.bosch.de/) 💜 [GlobalFoundries](https://gf.com/) 💜 [Infineon](https://www.infineon.com/) 💜 [XFab](https://www.xfab.com/) 💜 
+💚 [Fabmobil](https://www.fabmobil.org) 💛 [Silicon Saxony](https://silicon-saxony.de) 🩵 [Bosch](https://www.bosch.de/) ♥️ [GlobalFoundries](https://gf.com/) 🧡 [Infineon](https://www.infineon.com/) 💜 [XFab](https://www.xfab.com/) 🤍
