@@ -35,7 +35,9 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 
 - die `Configuration.h`-Datei in der Arduino IDE öffnen und die Einstellungen überprüfen:
  - Module entsprechend (de)aktivieren
-- die `passwoerter.h`-Datei in der Arduino IDE öffnen und die WLAN Einstellungen (SSID und Passwort) anpassen
+- die `passwoerter.h`-Datei in der Arduino IDE öffnen und:
+ - die WLAN Einstellungen anpassen (es können drei unterschiedliche mögliche WLANs voreingestellt werden)
+ - ggfs. die make.com Webhook URL eingeben
 
 ### Kompilieren und hochladen
 
@@ -67,7 +69,9 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 
 - die `Configuration.h`-Datei in VSCode öffnen und die Einstellungen überprüfen:
  - Module entsprechend (de)aktivieren
-- die `passwoerter.h`-Datei in VSCode öffnen und die WLAN Einstellungen (SSID und Passwort) anpassen
+- die `passwoerter.h`-Datei in VSCode öffnen und:
+ - die WLAN Einstellungen anpassen (es können drei unterschiedliche mögliche WLANs voreingestellt werden)
+ - ggfs. die make.com Webhook URL eingeben
 
 ### Kompilieren und hochladen
 
