@@ -27,7 +27,8 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
   - `Adafruit GFX Library` von `Adafruit`
   - `Adafruit SSD1306` von `Adafruit`  
   - `ArduinoJson` von `Benoit Blanchon`
-- Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
+- Den [Quellcode](https://github.com/Fabmobil/Pflanzensensor/releases) herunterladen und entpacken.
+  - `passwoerter_Beispiel.h` in `passwoerter.h` umbenennen
 - `Pflanzensensor.ino` im `Pflanzensensor`-Verzeichnis in der Arduino IDE öffnen 
 
 ### Anpassungen vornehmen
