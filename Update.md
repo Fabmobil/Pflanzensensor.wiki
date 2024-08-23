@@ -11,12 +11,14 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 > [!warning]
 > Der Pflanzensensor benötigt LittleFS. Dieses wird von der ArduinoIDE in Version >= 2 nicht unterstützt, von der ArduinoIDE in Versionen <2 schon.
 
-- [Arduino IDE](https://www.arduino.cc/en/software) herunterladen, installieren und starten
+- [Arduino IDE](https://www.arduino.cc/en/software) herunterladen und installieren
+- das [ArduinoIDE LittleFS Upload Plugin](https://github.com/earlephilhower/arduino-littlefs-upload/releases) herunterladen und nach `C:\Users\<username>\.arduinoIDE\plugins\` kopieren. Das `plugins` Verzeichnis muss ggfs. vorher angelegt werden.
+- Arduino IDE starten
 - `Datei` und `Voreinstellungen` auswählen
   - den Sketchbook-Speicherort öffnen, dort ein `tools`-Unterverzeichnis erstellen und dort hinein dieses [.zip-File](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin/releases/download/2.6.0/ESP8266LittleFS-2.6.0.zip) entpacken,
   - unter `Zusätzliche Boardverwalter-URLs` folgende URL eintragen: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 - unter `Werkzeuge` erst `Board: Arduino Uno` und dann `Board-Verwaltung..` wählen
-- in der Suchleiste `esp8266` eingeben und das `esp8266` Board instalieren (dauert ein wenig .. )
+- in der Suchleiste `esp8266` eingeben und die `esp8266` Tools installieren (dauert ein wenig .. )
 - Boardverwalter schließen
 - unter `Werkzeuge` erst `Board: Arduino Uno` dann `ESP8266 Boards` und dann `LOLIN(WEMOS) D1 R2 & mini` auswählen
 - unter `Werkzeuge` `Bibliotheken verwalten` auswählen und folgende Bibliotheken installieren:
