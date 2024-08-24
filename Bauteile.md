@@ -32,3 +32,6 @@ Dies ist die Basisausstattung des Pflanzensensors, diese benötigst du auf jeden
 
 * [1 Zoll OLED Display](https://www.amazon.de/APKLVSR-Bildschirm-Anzeigemodul-IIC-Bildschirm-kompatibel/dp/B0CFFK32S8/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2ZN5Q7U84U4GL&keywords=oled%2Barduino&qid=1697396260&sprefix=oled%2Barduino%2Caps%2C176&sr=8-4&th=1) (4,33€): ein kleines Display um die Messwerte deines Sensors anzuzeigen
 
+### Mehr Analogsensoren
+
+* an das Pflanzensensor PCB können noch bis zu 6 weitere Analogsensoren angeschlossen werden. Du kannst also bei sieben Pflanzen parallel die Bodenfeuchte messen. Oder bei 4 Pflanzen die Bodenfeuchte und die Lichtstärke.
