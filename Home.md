@@ -4,4 +4,4 @@
 > Dies ist das Dokumentationswiki des Fabmobil Pflanzensensors. In der Leiste rechts siehst du das Inhaltsverzeichnis mit den unterschiedlichen Unterseiten.
 
 > [!TIP]
-> Wenn du nach dem Lesen dieser Seiten noch fragen hast kannst du die gern per Mail an tommy@fabmobil.org stellen!
+> Wenn du nach dem Lesen dieser Seiten noch fragen hast kannst du die gern per Mail an [pflanzensensor@fabmobil.org](mailto:pflanzensensor@fabmobil.org) stellen!
