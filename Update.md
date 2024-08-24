@@ -11,9 +11,7 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 - [Arduino IDE](https://www.arduino.cc/en/software) herunterladen und installieren
 - das [ArduinoIDE LittleFS Upload Plugin](https://github.com/earlephilhower/arduino-littlefs-upload/releases) herunterladen und nach `C:\Users\<username>\.arduinoIDE\plugins\` kopieren. Das `plugins` Verzeichnis muss ggfs. vorher angelegt werden.
 - Arduino IDE starten
-- `Datei` und `Voreinstellungen` auswählen
-  - den Sketchbook-Speicherort öffnen, dort ein `tools`-Unterverzeichnis erstellen und dort hinein dieses [.zip-File](https://github.com/earlephilhower/arduino-esp8266littlefs-plugin/releases/download/2.6.0/ESP8266LittleFS-2.6.0.zip) entpacken,
-  - unter `Zusätzliche Boardverwalter-URLs` folgende URL eintragen: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+- `Datei` und `Voreinstellungen` auswählen und unter `Zusätzliche Boardverwalter-URLs` folgende URL eintragen: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 - unter `Werkzeuge` erst `Board: Arduino Uno` und dann `Board-Verwaltung..` wählen
 - in der Suchleiste `esp8266` eingeben und die `esp8266` Tools installieren (dauert ein wenig .. )
 - Boardverwalter schließen
