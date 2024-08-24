@@ -11,4 +11,5 @@ Folgende Bibliotheken werden verwendet und müssen ggfs. in der Arduino IDE heru
 | Helligkeit | keine externen Bibliotheken |
 | LEDAmpel | keine externen Bibliotheken |
 | Multiplexer | keine externen Bibliotheken |
+| Webhook | [ArduinoJson](https://registry.platformio.org/libraries/bblanchon/ArduinoJson)
 | Wifi | [ESP8266WiFi](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266WiFi), [ESP8266WebServer](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266WebServer), [ESP8266mDNS](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266mDNS) |
