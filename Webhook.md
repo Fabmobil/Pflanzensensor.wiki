@@ -22,10 +22,32 @@
 ## E-Mail-Szenario anpassen
 
 - klicke ganz links im Ablaufdiagramm auf `Webhooks` und dort auf `Create a webhook`: 
-![image](https://github.com/user-attachments/assets/e2b15d01-cc4a-4544-9967-75de036d1aa2)
+![image](https://github.com/user-attachments/assets/7cadd55e-d346-4078-931d-3b1ea08b0faf)
 - gib dem Webhook einen Namen. Die `IP Restrictions` können leer bleiben
 - Klicke auf `Copy address to clipboard`. In deiner Zwischenablage sollte jetzt ein Link liegen der ungefähr so aussieht: `https://hook.eu2.make.com/slsbftpr1mtihv07mbp3ab2w3uv664aa`
   - der Teil hinter `https://hook.eu2.make.com` (also in diesem Beispiel `/slsbftpr1mtihv07mbp3ab2w3uv664aa`) ist der Teil, der in deiner [Passwoerter.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/passwoerter_Beispiel.h#L11) als `webhookPfad`-Variable eingetragen werden muss
+- klicke ganz rechts auf eins der `Email`-Module und dann auf `Create a connection`. Folgende Einstellungen musst du setzen:
+  - `Connection type`: `Others (SMTP)`
+  - `Connection name`: ein dir sinnvoll erscheinender Name für die Verbindung
+  - `Email provider`: `Other`
+  - `Email address`: deine eigene Mailadresse bzw. während des Workshops im Fabmobil: `pflanzensensor@fabmobil.org`
+  - `Your full name`: der Name, der in den EMails als Absender stehen soll
+  - `SMTP server`: die URL des SMTP Servers deines Emailanbieters bzw. während des Workshops im Fabmobil: `smtp.datenkollektiv.net`
+  - `Port`: der Port des SMTP Servers deines Anbieters bzw. während des Workshops im Fabmobil: `587`
+  - `Use a secure connection (TLS)`: `Yes`
+  - `Use explizit TLS`: `Yes`
+  - `User name`: die Mailadresse, die du verwenden möchtest bzw. während des Workshops im Fabmobil: `pflanzensensor@fabmobil.org`
+  - `Password`: das Passwort für deinen Mailaccount. Während des Workshops im Fabmobil verraten dir das deine WorkshopleiterInnen
+- jetzt musst du die Adresse unter `To`, `Email address 1` anpassen und die Mailadresse eintragen, unter der du benachrichtigt werden möchtest
+- Am Ende bestätigst du mit klick auf `OK` unten rechts.
+- öffne nacheinander die anderen drei EMail Module und stelle folgendes ein:
+  - unter `Connection` wählst du deine gerade eingerichtete SMTP Verbindung aus
+  - unter `Email address 1` trägst du die Mailadresse ein, unter der du benachrichtigt werden möchtest
+  - bestätige mit einem klick auf `OK` unten rechts
+- die Konfiguration ist jetzt fertig. Speichere sie mit einem Klick auf den Speichern Knopf in der `CONTROLS` Leiste unten: 
+![image](https://github.com/user-attachments/assets/e69d2ca0-c410-48ff-b1cb-964e13339117)
+- jetzt musst du das Szenario noch aktivieren in dem du den Schalter unter `SCHEDULING` aktivierst: 
+![image](https://github.com/user-attachments/assets/d4098fef-deb7-4a1c-9819-cb93f11342bf)
 
 # Benachrichtigung über Telegram einrichten
 
