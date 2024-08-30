@@ -113,3 +113,116 @@
 - [[Kompiliere den Quellcode und spiele ihn auf deinen Pflanzensensor|Update]]
 - nachdem der Pflanzensensor angeschalten wurde solltest du eine entsprechende Nachricht empfangen: 
 ![image](https://github.com/user-attachments/assets/79047f18-41f2-424b-b4cc-068bf70f8d22)
+
+## manuelles Testen mit CURL
+
+- mit dem Linux und MacOS Kommandozeilenprogramm [curl](https://curl.se/) kannst du eine Testnachricht an den webhook schicken (Achtung! Webhook-URL muss angepasst werden!):
+```
+curl -X POST https://hook.eu2.make.com/URL_HIER_ANPASSEN -H "Content-Type: application/json" -d '[
+    {
+        "gruen": [
+            {
+                "name": "Lufttemperatur",
+                "wert": 28,
+                "einheit": "°C"
+            }
+        ],
+        "gelb": [
+            {
+                "name": "Luftfeuchte",
+                "wert": 47,
+                "einheit": "%"
+            }
+        ],
+        "rot": [
+            {
+                "name": "Bodenfeuchte",
+                "wert": 11,
+                "einheit": "%"
+            },
+            {
+                "name": "Helligkeit",
+                "wert": 2,
+                "einheit": "%"
+            },
+            {
+                "name": "Kleine Pflanze",
+                "wert": 172,
+                "einheit": "%"
+            },
+            {
+                "name": "Große Pflanze",
+                "wert": 173,
+                "einheit": "%"
+            }
+        ],
+        "status": "OK",
+        "alarmfrequenz": 8,
+        "pingfrequenz": 3
+    }
+]'
+```
+
+## manuelles Testen mit Windows Powershell
+
+Unter Microsoft Windows kannst du folgendes Powershellskript verwenden um den Webhook manuell zu testen (Achtung: URL muss angepasst werden!):
+```
+$uri = "https://hook.eu2.make.com/URL_HIER_ANPASSEN"
+
+$headers = @{
+    "Content-Type" = "application/json"
+}
+
+$body = @"
+[
+    {
+        "gruen": [
+            {
+                "name": "Lufttemperatur",
+                "wert": 28,
+                "einheit": "°C"
+            }
+        ],
+        "gelb": [
+            {
+                "name": "Luftfeuchte",
+                "wert": 47,
+                "einheit": "%"
+            }
+        ],
+        "rot": [
+            {
+                "name": "Bodenfeuchte",
+                "wert": 11,
+                "einheit": "%"
+            },
+            {
+                "name": "Helligkeit",
+                "wert": 2,
+                "einheit": "%"
+            },
+            {
+                "name": "Kleine Pflanze",
+                "wert": 172,
+                "einheit": "%"
+            },
+            {
+                "name": "Große Pflanze",
+                "wert": 173,
+                "einheit": "%"
+            }
+        ],
+        "status": "OK",
+        "alarmfrequenz": 8,
+        "pingfrequenz": 3
+    }
+]
+"@
+
+$response = Invoke-RestMethod -Uri $uri -Method Post -Headers $headers -Body $body
+
+Write-Output $response
+``` 
+- dieses Skript unter dem Namen `pflanzensensor_test.ps1` abspeichern 
+- eine Powershell öffnen, in das Verzeichnis mit dem Skript wechseln und dieses ausführen: `.\pflanzensensor_test.ps1`
+- falls es zu einer Fehlermeldung bezüglich der Ausführungsrichtlinie kommt, muss möglicherweise die Ausführungsrichtlinie für das aktuelle PowerShell-Fenster geändert werden: `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
