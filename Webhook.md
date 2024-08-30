@@ -56,7 +56,28 @@
 ![image](https://github.com/user-attachments/assets/e69d2ca0-c410-48ff-b1cb-964e13339117)
 - jetzt musst du das Szenario noch aktivieren in dem du den Schalter unter `SCHEDULING` aktivierst: 
 ![image](https://github.com/user-attachments/assets/d4098fef-deb7-4a1c-9819-cb93f11342bf)
-- mache jetzt weiter bei KeepAlive und dann bei [[Szenario testen|Webhook#szenario-testen]]
+
+# KeepAlive Szenario einrichten
+
+> [!NOTE]
+> make.com deaktiviert deine Webhooks automatisch wenn einige Tage keine Daten angekommen sind. Damit deine Benachrichtigung auch noch funktioniert, wenn du den Pflanzensensor länger nicht am Strom hattest, gibt es das KeepAlive Szenario. Es schickt 1x am Tag Pseudodaten an den Webhook, so dass dieser niemals deaktiviert wird.
+
+## KeepAlive Szenario importieren 
+
+- Gehe im Menü links zu `Webhooks` und kopiere die URL des Webhooks, den du für dein Benachrichtungsszenario erstellt hast: 
+![image](https://github.com/user-attachments/assets/f844eec0-7a20-4b55-a94f-80f00553f0b1)
+- Gehe nun im Menü links zu "Scenarios" und wähle `+ Create a new scenario`: 
+![image](https://github.com/user-attachments/assets/dc516ec8-3396-4c23-80b7-664b59ee89a6)
+- klicke unten bei `Controls` auf die `...` und wähle `Import Blueprint`: 
+![image](https://github.com/user-attachments/assets/f400f7c8-84fb-4a2b-845c-e79520ad1529)
+- wähle die [Dokumentation/make.com Vorlagen/Pflanzensensor_KeepAlive.json](https://github.com/Fabmobil/Pflanzensensor/raw/main/Dokumentation/make.com%20Vorlagen/Pflanzensensor_KeepAlive.json)-Datei aus dem Repository und importiere sie
+- klicke auf das HTTP-Modul und füge die vorhin kopierte Webhook-URL unter `URL` ein: 
+![image](https://github.com/user-attachments/assets/a893edc5-f288-4752-bb7b-d17318e3a173)
+- bestätige duch klicken auf `OK` unten rechts
+- die Konfiguration ist jetzt fertig. Speichere sie mit einem Klick auf den Speichern Knopf in der `CONTROLS` Leiste unten: 
+![image](https://github.com/user-attachments/assets/e69d2ca0-c410-48ff-b1cb-964e13339117)
+- jetzt musst du das Szenario noch aktivieren in dem du den Schalter unter `SCHEDULING` aktivierst: 
+![image](https://github.com/user-attachments/assets/d4098fef-deb7-4a1c-9819-cb93f11342bf)
 
 # Szenario testen
 
