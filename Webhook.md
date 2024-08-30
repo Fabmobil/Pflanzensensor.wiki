@@ -74,6 +74,7 @@
 - klicke auf das HTTP-Modul und füge die vorhin kopierte Webhook-URL unter `URL` ein: 
 ![image](https://github.com/user-attachments/assets/a893edc5-f288-4752-bb7b-d17318e3a173)
 - bestätige duch klicken auf `OK` unten rechts
+- klicke auf `Every 15 minutes` in der `SCHEDULING` Leiste unten links. Setze die Einstellung von `Run szenario` auf `Every day` und eine beliebige Uhrzeit. Bestätige durch klicken auf `OK` unten rechts: ![image](https://github.com/user-attachments/assets/4ef698ca-b71b-47c0-9cff-62c0643bc362)
 - die Konfiguration ist jetzt fertig. Speichere sie mit einem Klick auf den Speichern Knopf in der `CONTROLS` Leiste unten: 
 ![image](https://github.com/user-attachments/assets/e69d2ca0-c410-48ff-b1cb-964e13339117)
 - jetzt musst du das Szenario noch aktivieren in dem du den Schalter unter `SCHEDULING` aktivierst: 
