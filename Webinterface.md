@@ -56,6 +56,7 @@
 
 - stelle sicher, dass die `webhookPfad`-Variable in deiner `Passwoerter.h`-Datei richtig gesetzt ist
 - stelle sicher, dass das [Webhook-Modul](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L21) in der [Configuration.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/main/Pflanzensensor/Configuration.h) deines Pflanzensensors auf `true` gesetzt ist
-- eventuell willst du die [webhookFrequenz](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L99) und [webhookPingFrequenz](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L100)
-- [[Software aktualisieren|Kompiliere den Quellcode und spiele ihn auf deinen Pflanzensensor]]
-- nachdem der Pflanzensensor angeschalten wurde
+- eventuell willst du die [webhookFrequenz](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L99)- und [webhookPingFrequenz](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L100)-Variablen noch anpassen
+- [[Kompiliere den Quellcode und spiele ihn auf deinen Pflanzensensor|Update]]
+- nachdem der Pflanzensensor angeschalten wurde solltest du eine entsprechende Nachricht empfangen: 
+![image](https://github.com/user-attachments/assets/79047f18-41f2-424b-b4cc-068bf70f8d22)
