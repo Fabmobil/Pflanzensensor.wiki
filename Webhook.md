@@ -114,6 +114,9 @@
 - nachdem der Pflanzensensor angeschalten wurde solltest du eine entsprechende Nachricht empfangen: 
 ![image](https://github.com/user-attachments/assets/79047f18-41f2-424b-b4cc-068bf70f8d22)
 
+> [!TIP]
+> Wenn du eine solche Nachricht bekommen hast, sollte dein Pflanzensensor richtig eingrichtet sein damit er dir Nachrichten schicken kann. Falls du Dinge testen möchtest und nicht warten willst, bis `webhookFrequenz` bzw. `webhookPingFrequenz` abgelaufen ist, kannst du auch manuell eine Benachrichtigung auslösen. Wie das geht, steht hier unten drunter.
+
 ## manuelles Testen mit CURL
 
 - mit dem Linux und MacOS Kommandozeilenprogramm [curl](https://curl.se/) kannst du eine Testnachricht an den webhook schicken (Achtung! Webhook-URL muss angepasst werden!):
