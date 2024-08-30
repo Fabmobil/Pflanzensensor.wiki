@@ -2,7 +2,7 @@
 > Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kann, wenn etwas mit deiner Pflanze nicht stimmt, wird der Onlinedienst [https://www.make.com](make.com) verwendet. Hier wird erklärt, wie du dir dort einen Account anlegen und einrichten kannst.
 
 > [!TIP]
-> Du musst alle Schritte dieser Seite durcharbeiten mit einer Ausnahme: wenn du per Mail informiert werden möchtest kannst du weglassen und wenn du per Telegram informiert werden möchtest kannst du [[Benachrichtigung über E-Mail einrichten|Webhook#benachrichtigung-%C3%BCber-e-mail-einrichten]] weglassen.
+> Du musst alle Schritte dieser Seite durcharbeiten mit einer Ausnahme: wenn du per Mail informiert werden möchtest kannst du [[Benachrichtigung über Telegram einrichten|Webhook#benachrichtigung-%C3%BCber-telegram-einrichten]] weglassen und wenn du per Telegram informiert werden möchtest kannst du [[Benachrichtigung über E-Mail einrichten|Webhook#benachrichtigung-%C3%BCber-e-mail-einrichten]] weglassen.
 
 # Erstellen des make.com Accounts
 
