@@ -1,4 +1,4 @@
-# Einrichten des make.com Accounts
+# Einrichten des Webinterface
 
 Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kann, wenn etwas mit deiner Pflanze nicht stimmt, wird der Onlinedienst [https://www.make.com](make.com) verwendet. Hier wird erklärt, wie du dir dort einen Account anlegen und einrichten kannst.
 
@@ -42,6 +42,16 @@ Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kan
 - gib dem Webhook einen Namen. Die `IP Restrictions` können leer bleiben
 - Klicke auf `Copy address to clipboard`. In deiner Zwischenablage sollte jetzt ein Link liegen der ungefähr so aussieht: `https://hook.eu2.make.com/slsbftpr1mtihv07mbp3ab2w3uv664aa`
   - der Teil hinter `https://hook.eu2.make.com` (also in diesem Beispiel `/slsbftpr1mtihv07mbp3ab2w3uv664aa`) ist der Teil, der in deiner [Passwoerter.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/passwoerter_Beispiel.h#L11) als `webhookPfad`-Variable eingetragen werden muss
-- @FabmobilPflanzensensorBot anschreiben
-- ID unter https://api.telegram.org/bot6493488837:AAFbrlw3zkzUF3gYJQw0_Y-BsN8rMKbbzPc/getUpdates ablesen: 
+- Öffne Telegram und schreibe @FabmobilPflanzensensorBot an
+- Öffne https://api.telegram.org/bot6493488837:AAFbrlw3zkzUF3gYJQw0_Y-BsN8rMKbbzPc/getUpdates in deinem Browser und lies die ID des Chats ab: 
 ![image](https://github.com/user-attachments/assets/ed9fb7be-96c3-485c-b607-87b9a21f1da1)
+- Öffne nacheinander alle vier `Telegram Bot`-Module und
+  - setze die `Connection` auf `Pflanzensensorbot`
+  - trage die Chat-ID, die du eben herausgefunden hast, bei `Chat ID` ein
+  - bestätige mit `OK` unten rechts.
+- die Konfiguration ist jetzt fertig. Speichere sie mit einem Klick auf den Speichern Knopf in der `CONTROLS` Leiste unten: 
+![image](https://github.com/user-attachments/assets/e69d2ca0-c410-48ff-b1cb-964e13339117)
+
+## Szenario testen
+
+- 
