@@ -42,4 +42,6 @@ Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kan
 - gib dem Webhook einen Namen. Die `IP Restrictions` können leer bleiben
 - Klicke auf `Copy address to clipboard`. In deiner Zwischenablage sollte jetzt ein Link liegen der ungefähr so aussieht: `https://hook.eu2.make.com/slsbftpr1mtihv07mbp3ab2w3uv664aa`
   - der Teil hinter `https://hook.eu2.make.com` (also in diesem Beispiel `/slsbftpr1mtihv07mbp3ab2w3uv664aa`) ist der Teil, der in deiner [Passwoerter.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/passwoerter_Beispiel.h#L11) als `webhookPfad`-Variable eingetragen werden muss
-- ID unter https://api.telegram.org/bot6493488837:AAFbrlw3zkzUF3gYJQw0_Y-BsN8rMKbbzPc/ ablesen
+- @FabmobilPflanzensensorBot anschreiben
+- ID unter https://api.telegram.org/bot6493488837:AAFbrlw3zkzUF3gYJQw0_Y-BsN8rMKbbzPc/getUpdates ablesen: 
+![image](https://github.com/user-attachments/assets/ed9fb7be-96c3-485c-b607-87b9a21f1da1)
