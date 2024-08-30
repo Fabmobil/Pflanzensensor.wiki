@@ -54,4 +54,6 @@
 
 # Szenario testen
 
+- stelle sicher, dass die `webhookPfad`-Variable in deiner `Passwoerter.h`-Datei richtig gesetzt ist
+- stelle sicher, dass das [Webhook-Modul](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L21) in der [Configuration.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/main/Pflanzensensor/Configuration.h) deines Pflanzensensors auf `true` gesetzt ist
 - 
