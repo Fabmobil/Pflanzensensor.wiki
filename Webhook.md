@@ -38,6 +38,8 @@
   - `Use explizit TLS`: `Yes`
   - `User name`: die Mailadresse, die du verwenden möchtest bzw. während des Workshops im Fabmobil: `pflanzensensor@fabmobil.org`
   - `Password`: das Passwort für deinen Mailaccount. Während des Workshops im Fabmobil verraten dir das deine WorkshopleiterInnen
+  - so in etwa sieht das dann aus: 
+![image](https://github.com/user-attachments/assets/662824a3-5682-4406-a5a7-e4ddc6868b2e)
 - jetzt musst du die Adresse unter `To`, `Email address 1` anpassen und die Mailadresse eintragen, unter der du benachrichtigt werden möchtest
 - Am Ende bestätigst du mit klick auf `OK` unten rechts.
 - öffne nacheinander die anderen drei EMail Module und stelle folgendes ein:
