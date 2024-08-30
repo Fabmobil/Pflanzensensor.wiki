@@ -89,8 +89,6 @@
 > [!NOTE]
 > make.com deaktiviert deine Webhooks automatisch wenn einige Tage keine Daten angekommen sind. Damit deine Benachrichtigung auch noch funktioniert, wenn du den Pflanzensensor länger nicht am Strom hattest, gibt es das KeepAlive Szenario. Es schickt 1x am Tag Pseudodaten an den Webhook, so dass dieser niemals deaktiviert wird.
 
-## KeepAlive Szenario importieren 
-
 - Gehe im Menü links zu `Webhooks` und kopiere die URL des Webhooks, den du für dein Benachrichtungsszenario erstellt hast: 
 ![image](https://github.com/user-attachments/assets/f844eec0-7a20-4b55-a94f-80f00553f0b1)
 - Gehe nun im Menü links zu "Scenarios" und wähle `+ Create a new scenario`: 
