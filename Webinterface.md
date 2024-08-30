@@ -1,4 +1,5 @@
-Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kann, wenn etwas mit deiner Pflanze nicht stimmt, wird der Onlinedienst [https://www.make.com](make.com) verwendet. Hier wird erklärt, wie du dir dort einen Account anlegen und einrichten kannst.
+> [!TIP]
+> Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kann, wenn etwas mit deiner Pflanze nicht stimmt, wird der Onlinedienst [https://www.make.com](make.com) verwendet. Hier wird erklärt, wie du dir dort einen Account anlegen und einrichten kannst.
 
 # Erstellen des make.com Accounts
 
