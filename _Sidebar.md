@@ -1,5 +1,3 @@
-- [[Webinterface]]
-- [[Serielle Schnittstelle]]
 - [[Quellcode|Quellcode]]
   - [[Erklärungen|Erklaerungen]]
     - [[Configuration.h]]
@@ -9,3 +7,4 @@
   - [[Bauteile]]
   - [[Schaltplan]]
   - [[PCB]]
+- [[Webinterface]]
