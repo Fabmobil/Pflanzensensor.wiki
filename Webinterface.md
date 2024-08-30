@@ -49,6 +49,7 @@ Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kan
   - setze die `Connection` auf `Pflanzensensorbot`
   - trage die Chat-ID, die du eben herausgefunden hast, bei `Chat ID` ein
   - bestätige mit `OK` unten rechts.
+  - ![image](https://github.com/user-attachments/assets/18226606-540c-45c1-b728-a49aec6a039e)
 - die Konfiguration ist jetzt fertig. Speichere sie mit einem Klick auf den Speichern Knopf in der `CONTROLS` Leiste unten: 
 ![image](https://github.com/user-attachments/assets/e69d2ca0-c410-48ff-b1cb-964e13339117)
 
