@@ -4,6 +4,9 @@
 > [!TIP]
 > Du musst alle Schritte dieser Seite von oben nach unten durcharbeiten mit einer Ausnahme: wenn du per Mail informiert werden möchtest kannst du [[Benachrichtigung über Telegram einrichten|Webhook#benachrichtigung-%C3%BCber-telegram-einrichten]] weglassen und wenn du per Telegram informiert werden möchtest kannst du [[Benachrichtigung über E-Mail einrichten|Webhook#benachrichtigung-%C3%BCber-e-mail-einrichten]] weglassen.
 
+> [!TIP]
+> Wenn du rechts auf `Pages` klickst wird dir ein Inhaltsverzeichnis dieser Seite eingeblendet.
+
 # Erstellen des make.com Accounts
 
 - gehe auf [https://www.make.com](make.com) und klicke auf `Get started free`
