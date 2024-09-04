@@ -73,4 +73,10 @@ Hier die Erklärung zu den unterschiedlichen Einstellungen:
 - **Einstellungen löschen**
   - wenn du in das Eingabgefeld dort `JA!` eingibst und auf `Absenden` klickst, werden alle Einstellungen, die du gemacht hast, zurückgesetzt. Dein Pflanzensensor wird dann wieder auf die Einstellungen zurückgesetzt, die du beim Flashen gesetzt hast
 - **Passwort**
-  - in das `Passwort` Eingabefeld gibst du das Passwort ein, welches du in der [Configuration.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L104) als `wifiAdminPasswort` gesetzt hast. Nur wenn das Passwort übereinstimmt, werden deine Änderungen übernommen sobald du auf `Absenden` klickst.
+  - in das `Passwort` Eingabefeld gibst du das Passwort ein, welches du in der [Configuration.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/Configuration.h#L104) als `wifiAdminPasswort` gesetzt hast. Nur wenn das Passwort übereinstimmt, werden deine Änderungen übernommen sobald du auf `Absenden` klickst:
+    - wenn das Passwort richtig war wirst du auf diese Seite weitergeleitet: 
+![image](https://github.com/user-attachments/assets/e01d3a28-eeb0-4eb7-86cc-720473ef9dc5)
+    - wenn das Passwort falsch war wirst du auf diese Seite weitergeleitet:
+![image](https://github.com/user-attachments/assets/0e17aae7-f755-49ea-a005-c4f7600ccdcf)
+    - in beiden Fällen hast du unten Links zur Startseite und zur Adminseite.
+
