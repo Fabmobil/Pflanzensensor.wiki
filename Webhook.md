@@ -12,6 +12,7 @@
 - gehe auf [make.com](https://www.make.com) und klicke auf `Get started free`
 - melde dich mit deinem Google, Facebook oder Github Account an bzw. erstelle dir einen neuen Account mit einer Emailadresse
 - nach dem Erstellen des Accounts werden dir einige Fragen gestellt, z.B. nach deinem Beruf. Beantworte sie irgendwie, es ist egal.
+- das Passwort für den make.com-Account solltest du dir notieren, damit du später Anpassungen vornehmen kannst falls das notwendig ist.
 
 # Benachrichtigung über E-Mail einrichten
 
