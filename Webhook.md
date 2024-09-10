@@ -1,5 +1,5 @@
 > [!NOTE]
-> Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kann, wenn etwas mit deiner Pflanze nicht stimmt, wird der Onlinedienst [https://www.make.com](make.com) verwendet. Hier wird erklärt, wie du dir dort einen Account anlegen und einrichten kannst.
+> Damit der Pflanzensensor dir per Email oder Telegramnachricht Bescheid geben kann, wenn etwas mit deiner Pflanze nicht stimmt, wird der Onlinedienst [make.com](https://www.make.com) verwendet. Hier wird erklärt, wie du dir dort einen Account anlegen und einrichten kannst.
 
 > [!TIP]
 > Du musst alle Schritte dieser Seite von oben nach unten durcharbeiten mit einer Ausnahme: wenn du per Mail informiert werden möchtest kannst du [[Benachrichtigung über Telegram einrichten|Webhook#benachrichtigung-%C3%BCber-telegram-einrichten]] weglassen und wenn du per Telegram informiert werden möchtest kannst du [[Benachrichtigung über E-Mail einrichten|Webhook#benachrichtigung-%C3%BCber-e-mail-einrichten]] weglassen.
@@ -9,7 +9,7 @@
 
 # Erstellen des make.com Accounts
 
-- gehe auf [https://www.make.com](make.com) und klicke auf `Get started free`
+- gehe auf [make.com](https://www.make.com) und klicke auf `Get started free`
 - melde dich mit deinem Google, Facebook oder Github Account an bzw. erstelle dir einen neuen Account mit einer Emailadresse
 - nach dem Erstellen des Accounts werden dir einige Fragen gestellt, z.B. nach deinem Beruf. Beantworte sie irgendwie, es ist egal.
 
@@ -21,7 +21,8 @@
 ![image](https://github.com/user-attachments/assets/dc516ec8-3396-4c23-80b7-664b59ee89a6)
 - klicke unten bei `Controls` auf die `...` und wähle `Import Blueprint`: 
 ![image](https://github.com/user-attachments/assets/f400f7c8-84fb-4a2b-845c-e79520ad1529)
-- wähle die [Dokumentation/make.com Vorlagen/Pflanzensensor_Mail.json](https://github.com/Fabmobil/Pflanzensensor/raw/main/Dokumentation/make.com%20Vorlagen/Pflanzensensor_Mail.json)-Datei aus dem Repository und importiere sie (Rechtsklick -> speichern unter)
+- wähle die [Dokumentation/make.com Vorlagen/Pflanzensensor_Mail.json](https://github.com/Fabmobil/Pflanzesensor/raw/main/Dokumentation/make.com%20Vorlagen/Pflanzensensor_Mail.json)-Datei aus dem Repository und importiere sie:
+  - Rechtsklick auf den Link und speichern unter
 
 ## E-Mail-Szenario anpassen
 
