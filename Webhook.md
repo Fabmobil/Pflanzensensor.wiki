@@ -30,7 +30,7 @@
 ![image](https://github.com/user-attachments/assets/7cadd55e-d346-4078-931d-3b1ea08b0faf)
 - gib dem Webhook einen Namen. Die `IP Restrictions` können leer bleiben
 - Klicke auf `Copy address to clipboard`. In deiner Zwischenablage sollte jetzt ein Link liegen der ungefähr so aussieht: `https://hook.eu2.make.com/slsbftpr1mtihv07mbp3ab2w3uv664aa`
-  - der Teil hinter `https://hook.eu2.make.com` (also in diesem Beispiel `/slsbftpr1mtihv07mbp3ab2w3uv664aa`) ist der Teil, der in deiner [Passwoerter.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/passwoerter_Beispiel.h#L11) als `webhookPfad`-Variable eingetragen werden muss
+  - der Teil hinter `https://hook.eu2.make.com` (also in diesem Beispiel `/slsbftpr1mtihv07mbp3ab2w3uv664aa`) ist der Teil, der in deiner [Passwoerter.h-Datei](https://github.com/Fabmobil/Pflanzensensor/blob/c00b721a5abe333f02ff9c1043dade9422e3dc47/Pflanzensensor/passwoerter_Beispiel.h#L11) als `webhookPfad`-Variable eingetragen werden muss. Dazu öffnest du das Pflanzensensor-Projekt in deiner Arduino IDE, suchst oben in der Leiste die passwoerter.h - Datei aus und änderst sie dort.
 - klicke ganz rechts auf eins der `Email`-Module und dann auf `Create a connection`. Folgende Einstellungen musst du setzen:
   - `Connection type`: `Others (SMTP)`
   - `Connection name`: ein dir sinnvoll erscheinender Name für die Verbindung
