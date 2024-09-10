@@ -17,12 +17,12 @@
 
 ## E-Mail-Szenario importieren
 
-- Gehe im Menü Links zu "Scenarios" und wähle `+ Create a new scenario`: 
+- lade die [Dokumentation/make.com Vorlagen/Pflanzensensor_Mail.json](https://github.com/Fabmobil/Pflanzensensor/raw/main/Dokumentation/make.com%20Vorlagen/Pflanzensensor_Mail.json)-Datei mit einem Rechtsklick auf den Link und dem Auswählen von `Ziel speichern unter...` herunter und speichere sie auf deinem PC, z.B. im Downloads-Ordner
+- Gehe auf der make.com Seite im Menü Links zu "Scenarios" und wähle `+ Create a new scenario`: 
 ![image](https://github.com/user-attachments/assets/dc516ec8-3396-4c23-80b7-664b59ee89a6)
 - klicke unten bei `Controls` auf die `...` und wähle `Import Blueprint`: 
 ![image](https://github.com/user-attachments/assets/f400f7c8-84fb-4a2b-845c-e79520ad1529)
-- wähle die [Dokumentation/make.com Vorlagen/Pflanzensensor_Mail.json](https://github.com/Fabmobil/Pflanzesensor/raw/main/Dokumentation/make.com%20Vorlagen/Pflanzensensor_Mail.json)-Datei aus dem Repository und importiere sie:
-  - Rechtsklick auf den Link und speichern unter
+- wähle die eben heruntergeladene `Pflanzensensor_Mail.json`-Datei aus
 
 ## E-Mail-Szenario anpassen
 
