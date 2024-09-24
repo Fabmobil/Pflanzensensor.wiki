@@ -7,6 +7,6 @@
   - [[Bauteile]]
   - [[Schaltplan]]
   - [[PCB]]
-  - [[mehr Sensoren]]
+  - [[mehr Sensoren|Erweiterungen]]
 - [[Webinterface]]
 - [[Webhook]]
