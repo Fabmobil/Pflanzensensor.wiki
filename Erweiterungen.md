@@ -1,0 +1,3 @@
+Der Pflanzensensor kann mit noch mehr Sensoren ausgerüstet werden:
+- dank dem Multiplexer können bis zu acht Analogsensoren angeschlossen werden. Im Quellcode ist das auch schon Teil des Quellcodes: in der `einstellungen.h`-Datei können `MODUL_ANALOG3` bis `MODUL_ANALOG8` aktiviert werden. Auf dem PCB sind die entsprechenden Stecker mit `X0` bis `X&` beschriftet
+- die letzten drei verfügbaren digitalen Ein- bzw. Ausgänge sind auf dem Pflanzensensor-PCB auch nach außen geführt und mit `SD1`, `SD2` und `SD3` bezeichnet
