@@ -1,8 +1,9 @@
-- [[Quellcode|Quellcode]]
+- [[Code|Code]]
   - [[Erklärungen|Erklaerungen]]
     - [[Configuration.h]]
   - [[Software aktualisieren|Update]]
   - [[externe Bibliotheken|externe_Bibliotheken]]
+  - [[automatische Kalibrierung|automatische Kalibrierung]] der Analogsensoren
 - [[Hardware|Hardware]]
   - [[Bauteile]]
   - [[Schaltplan]]
