@@ -10,4 +10,5 @@
   - [[PCB]]
   - [[mehr Sensoren|Erweiterungen]]
 - [[Webinterface]]
+  - [[Webinterface/Einstellungsseite]]
 - [[Webhook]]
