@@ -1,75 +1,90 @@
 # 🎯 Sensor-Autokalibrierung
 
-## 📖 Was ist Autokalibrierung?
+## Das Problem
 
-Stell dir vor, du hast einen Bodenfeuchtesensor, der Werte misst. Diese Werte können zwischen 0 und 1023 liegen. Aber woher weiß der Computer, was "trocken" und was "feucht" ist?
+Ein Bodenfeuchtesensor gibt Zahlen zwischen 0 und 1023 aus. Aber jede Erde ist anders.  In sandigem Boden bedeutet "300" vielleicht schon "sehr feucht", während in lehmiger Erde "300" noch "ziemlich trocken" sein kann.
 
-**Das Problem:** Jede Erde ist anders! In sandigem Boden bedeutet "300" vielleicht schon "sehr feucht", während in lehmiger Erde "300" "ziemlich trocken" bedeutet.
+### Die Lösung
 
-**Wichtig:** Dieser Sensor arbeitet **invertiert** - das bedeutet:
-- **Niedriger Messwert (z.B. 200)** = **hohe Feuchtigkeit** (nasse Erde)
-- **Hoher Messwert (z.B. 800)** = **niedrige Feuchtigkeit** (trockene Erde)
+Mit der automatischen Kalibrierung kann der Sensor automatisch lernen, was in **deiner** Umgebung "trocken" und "feucht" ist. Er passt kontinuierlich zwei Werte an:
+- **Minimum** = feuchtester bekannter Zustand
+- **Maximum** = trockenster bekannter Zustand
 
-**Die Lösung:** Der Sensor 🤖 lernt automatisch, was in seiner Umgebung "niedrig" und "hoch" ist!
+---
 
 ## 🔧 Wie funktioniert der Algorithmus?
 
-Der Algorithmus merkt sich zwei wichtige Werte:
+### 1. Sofortige Anpassung bei neuen Extremen ⚡
 
-- **Minimum (min_value):** Der niedrigste Wert, den der Sensor bisher gesehen hat
-- **Maximum (max_value):** Der höchste Wert, den der Sensor bisher gesehen hat
-
-### 🧠 Das Besondere: Exponentielles Vergessen
-
-Der Sensor "vergisst" langsam alte Werte! Das geschieht mit einer **exponentiellen Glättungsformel** (EMA - Exponential Moving Average):
-
-```
-neuer_wert = alter_wert + α × (messung - alter_wert)
-```
-
-Dabei ist:
-- **α (Alpha) = 0,005** - die Vergessensrate
-- Ein kleines Alpha bedeutet **langsames Vergessen** (nur 0,5% Anpassung pro Messung)
-- Ein großes Alpha würde schnelles Vergessen bedeuten
-
-### Schritt für Schritt:
-
-1. **Start:** Der erste Messwert wird als Minimum UND Maximum gespeichert
-
-2. **Neue Messung niedriger als Minimum?**  
-   → Sofort als neues Minimum speichern (keine Verzögerung!)
-
-3. **Neue Messung höher als Maximum?**  
-   → Sofort als neues Maximum speichern (keine Verzögerung!)
-
-4. **Messung zwischen Minimum und Maximum?**  
-   → Minimum wandert langsam nach oben: `min_neu = min_alt + α × (messung - min_alt)`  
-   → Maximum wandert langsam nach unten: `max_neu = max_alt + α × (messung - max_alt)`
+Wenn eine Messung **außerhalb** der bekannten Grenzen liegt:
+- **Neuer niedrigster Wert** → Minimum wird **sofort** gesetzt
+- **Neuer höchster Wert** → Maximum wird **sofort** gesetzt
 
 **Beispiel:**
-- Aktuelles Minimum: 100 (sehr feucht)
-- Neue Messung: 500 (mittlere Feuchtigkeit)
-- Alpha: 0,005
-- Berechnung: `100 + 0,005 × (500 - 100) = 100 + 2 = 102`
-- Das Minimum steigt also um 2 Punkte (der Sensor "vergisst" langsam die alten sehr feuchten Werte)
+- Bisheriges Minimum: 300
+- Neue Messung: 250 (noch nasser!)
+- → Minimum = 250 ✅
+
+### 2. Langsames Vergessen alter Werte 🕒
+
+Wenn Messungen **innerhalb** der Grenzen liegen, wandern die Grenzen **langsam**:
+
+
+- **Minimum** wandert langsam **nach oben** (vergisst alte, sehr nasse Zustände)
+- **Maximum** wandert langsam **nach unten** (vergisst alte, sehr trockene Zustände)
+
+---
+
+## 🕒 Was ist die Halbwertszeit?
+
+Die **Halbwertszeit** bestimmt, wie schnell alte Extremwerte "vergessen" werden.
+
+### Definition
+
+Nach Ablauf **einer Halbwertszeit** hat sich der Unterschied zwischen gespeichertem Wert und aktueller Messung **halbiert**.
+
+**Beispiel:**
+- **Halbwertszeit:** 1 Tag (24h)
+- **Gespeichertes Minimum:** 200
+- **Aktuelle Messungen:** konstant bei 400
+
+| Zeitpunkt | Gespeichertes Minimum | Unterschied zu 400 |
+|-----------|----------------------|-------------------|
+| Start | 200 | 200 |
+| Nach 1 Tag | 300 | 100 (halbiert!) |
+| Nach 2 Tagen | 350 | 50 (wieder halbiert!) |
+| Nach 3 Tagen | 375 | 25 (wieder halbiert!) |
+
+### Die Mathematik dahinter
+
+Der **Alpha-Wert (α)** wird aus der Halbwertszeit berechnet:
+
+```
+n = Halbwertszeit / Messintervall
+α = 1 - 0.5^(1/n)
+```
+
+- **Kleines α** (≈0.001) = lange Halbwertszeit = langsames Vergessen
+- **Großes α** (≈0.1) = kurze Halbwertszeit = schnelles Vergessen
+
+---
+
+## 🌱 Wann welche Halbwertszeit?
+
+| Halbwertszeit | Alpha (α) | Anwendungsfall | Beispiel |
+|---------------|-----------|----------------|----------|
+| **12 Stunden** | ≈0.05 | Schnelle Änderungen | Lichtsensor am Fenster 💡 |
+| **3 Tage** | ≈0.01 | Langsame Änderungen | Bodenfeuchte (kleiner Topf) 🪴 |
+| **1 Woche** | ≈0.004 | Sehr langsame Änderungen | Bodenfeuchte (großer Topf/Garten) |
+
 
 ## 📊 Visualisierung
 
-<img width="905" height="545" alt="Bildschirmfoto vom 2025-10-20 20-41-59" src="https://github.com/user-attachments/assets/3d37100f-5f62-4d39-924e-630fc9add4d5" />
+![alt](url)
+<img width="1124" height="539" alt="Visualisierung automatische Kalibrierung" src="https://github.com/user-attachments/assets/e6149425-db35-4378-a942-656782c0687c" />
 
+- **🔵 Blaue Linie:** Aktuelle Messwerte des Sensors
+- **🟢 Grüne Linie:** Minimum (feuchtester Wert) - springt sofort nach unten bei neuen Tiefstwerten, wandert sonst langsam nach oben
+- **🟠 Orange Linie:** Maximum (trockenster Wert) - springt sofort nach oben bei neuen Höchstwerten, wandert sonst langsam nach unten
 
-In der Grafik siehst du:
-- **Blaue Linie:** Die tatsächlichen Messwerte des Bodenfeuchtesensors
-- **Grüne Linie:** Das Minimum (feuchtester Wert), das langsam nach oben "driftet"
-- **Orange Linie:** Das Maximum (trockenster Wert), das langsam nach unten "driftet"
-
-## 💡 Warum ist das nützlich?
-
-- **Automatische Anpassung:** Der Sensor passt sich verschiedenen Bodenarten an, ohne dass du etwas tun musst
-- **Flexibel:** Funktioniert in sandiger Erde genauso wie in lehmigem Boden
-- **Vergessen:** Alte, nicht mehr relevante Werte werden langsam vergessen (z.B. wenn die Erde früher mal sehr nass war)
-- **Prozentrechnung:** Du kannst den Wert zwischen 0% (trocken) und 100% (feucht) umrechnen:
-
-```cpp
-prozent = 100 - (messung - min_value) / (max_value - min_value) × 100
-```
+---
