@@ -10,7 +10,7 @@
   - [[PCB]]
   - [[mehr Sensoren|Erweiterungen]]
 - [[Webinterface]]
-  - [[Webinterface/Geräteeinstellungen|Geräteeinstellungen]]
+  - [[Geräteeinstellungen|Webinterface/Geräteeinstellungen]]
   - [[Webinterface/Sensoreinstellungen|Geräteeinstellungen]]
   - [[Webinterface/Displayeinstellungen|Displayeinstellungen]]
   - [[Webinterface/Update|Update]]
