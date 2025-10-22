@@ -55,27 +55,14 @@ Nach Ablauf **einer Halbwertszeit** hat sich der Unterschied zwischen gespeicher
 | Nach 2 Tagen | 350 | 50 (wieder halbiert!) |
 | Nach 3 Tagen | 375 | 25 (wieder halbiert!) |
 
-### Die Mathematik dahinter
-
-Der **Alpha-Wert (α)** wird aus der Halbwertszeit berechnet:
-
-```
-n = Halbwertszeit / Messintervall
-α = 1 - 0.5^(1/n)
-```
-
-- **Kleines α** (≈0.001) = lange Halbwertszeit = langsames Vergessen
-- **Großes α** (≈0.1) = kurze Halbwertszeit = schnelles Vergessen
-
----
 
 ## 🌱 Wann welche Halbwertszeit?
 
-| Halbwertszeit | Alpha (α) | Anwendungsfall | Beispiel |
-|---------------|-----------|----------------|----------|
-| **12 Stunden** | ≈0.05 | Schnelle Änderungen | Lichtsensor am Fenster 💡 |
-| **3 Tage** | ≈0.01 | Langsame Änderungen | Bodenfeuchte (kleiner Topf) 🪴 |
-| **1 Woche** | ≈0.004 | Sehr langsame Änderungen | Bodenfeuchte (großer Topf/Garten) |
+| Halbwertszeit | Anwendungsfall | Beispiel |
+|---------------|----------------|----------|
+| **12 Stunden** | Schnelle Änderungen | Lichtsensor am Fenster 💡 |
+| **3 Tage** | Langsame Änderungen | Bodenfeuchte (kleiner Topf) 🪴 |
+| **1 Woche** | Sehr langsame Änderungen | Bodenfeuchte (großer Topf/Garten) |
 
 
 ## 📊 Visualisierung
