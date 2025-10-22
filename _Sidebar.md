@@ -3,7 +3,7 @@
     - [[Configuration.h]]
   - [[Software aktualisieren|Update]]
   - [[externe Bibliotheken|externe_Bibliotheken]]
-  - [[automatische Kalibrierung|automatische Kalibrierung]] der Analogsensoren
+  - [[automatische Kalibrierung|automatische Kalibrierung]]
 - [[Hardware|Hardware]]
   - [[Bauteile]]
   - [[Schaltplan]]
