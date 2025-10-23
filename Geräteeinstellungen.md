@@ -6,7 +6,7 @@ Die Admin-Seite gliedert sich in folgende Bereiche:
 - [[Systemaktionen|Geräteeinstellungen#systemaktionen]]
 - [[WiFi-Einstellungen|Geräteeinstellungen#wifi-einstellungen]]
 - [[Systeminformationen|Geräteeinstellungen#systeminformationen]]
-- [[Debug-Einstellungen|Geräteeinstellungen#debug-einstellungen]]
+- [[Log Einstellungen|Geräteeinstellungen#log-einstellungen]]
 - Navigation / Footer
 
 ## Systemeinstellungen
