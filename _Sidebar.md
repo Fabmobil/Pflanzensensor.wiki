@@ -9,4 +9,3 @@
   - [[Schaltplan]]
   - [[PCB]]
   - [[mehr Sensoren|Erweiterungen]]
-- [[Webhook]]
