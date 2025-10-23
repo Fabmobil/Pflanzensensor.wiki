@@ -14,41 +14,34 @@
   - **Modus 1: Alle Messungen anzeigen** -- deine LED Ampel zeigt den Status des Sensors, der gerade auf dem Display angezeigt wird. Wenn der Sensor auf dem Display wechselt, wechselt auch die Anzeige der LED Ampel
   - **Modus 2: Nur ausgewählte Messung anzeigen** -- deine LED Ampel zeigt immer den Status der von dir darunter ausgewählten Messung an.
 
-3) Sensor-Konfiguration (pro Sensorblock)
-Jeder Sensorblock enthält die wichtigsten Konfigurationsfelder:
-- Messintervall: Anzahl Sekunden zwischen automatischen Messungen. Direkter "Messen"-Button löst eine sofortige Messung aus.
-- Sensorname: Freier Text zur leichteren Identifikation.
-- Skala invertieren: Checkbox. Bei aktiver Invertierung werden hohe Rohwerte als niedrige Prozentwerte interpretiert (nützlich für bestimmte Sensorcharakteristiken).
+## Sensor-Konfiguration 
 
-3.1) Letzter Messwert & Min/Max
-- Letzter Messwert: Anzeige des zuletzt gemessenen Wertes und evtl. Fehlercode.
-- Min / Max Felder: Angezeigte berechnete minimal/maximal-Werte basierend auf Messhistorie; "Zurücksetzen" entfernt die aktuellen Min/Max-Werte.
+### Analogsensoren
 
-3.2) Schwellwerte
-- Gelb min / Grün min / Grün max / Gelb max: Prozentuale Schwellenwerte zur Einordnung in Ampelfarben. Werden für Anzeige (Ampel, Startseite) und Alarmierung verwendet.
-- UI: Schwellenwerte können per Eingabe oder Slider gesetzt werden; die Visualisierung zeigt die aktuelle Position relativ zu den Grenzwerten.
+> [!tip]
+> Analogsensoren bei deinem Pflanzensensor sind der Lichtstärkesensor und die Bodenfeuchtesensoren.
 
-3.3) Rohwerte Berechnungslimits
-- Min / Letzter / Max: Rohwerte in Sensoreinheit (z. B. ADC-Werte). Diese Limits begrenzen die Umrechnung zu Prozentwerten.
-- Autokalibrierung aktivieren: Wenn aktiv, passt das Gerät die Min/Max automatisch an beobachtete Rohwerte an (vorsichtig verwenden).
+<img width="903" height="1191" alt="image" src="https://github.com/user-attachments/assets/c1a16c9d-df95-44ec-9758-d378945be49b" />
 
-3.4) Rohwerte Extremesswerte
-- Min / Max: Härtere Grenzen für Rohwerte; werden zur Validierung und Filterung extremer Messwerte genutzt.
+Die Analogsensorbox ist in verschiedene Bereiche unterteilt:
+- **Messintervall**: Anzahl Sekunden zwischen automatischen Messungen.
+  - Der **Messen-Button** löst eine sofortige Messung aus (sofort bedeutet: in den nächsten 10 Sekunden. Unser kleiner Sensor hat viel zu tun und kann nicht immer sofort reagieren).
+- **Sensorname**: Hier kannst du den Namen deiner Messung verändern
+- **Skala invertieren**: Wenn diese Checkbox ausgewählt wird geschieht die Umrechnung der Messwerte invertiert: ein hoher Rohmesswert führt zu einem niedrigen Prozentwert und umgedreht. Das ist bei den Bodenfeuchtesensoren wichtig, denn diese funktionieren invertiert.
+- **relative Messwerte** Box mit folgenden Inhalten:
+  - es wird dir der **letzte Messwert** angezeigt
+  - außerdem der **kleinste** (`Min`) und **größte** (`Max`) **Messwert** den der Sensor bisher gemessen hat
+    - mit dem **Zurücksetzen** Button können diese Werte gelöscht werden
+  - **Schwellwerte** erlauben es, die Grenzen für den roten, gelben und grünen Bereich festzulegen:
+    - entweder über die Eingabefelder oder durch das ziehen der Zahlen auf der Skala darunter
+    - auf der Unterseite der Skala wird der letzte Messwert und das bisher gemessene Minimum und Maximum dargestellt
+- **Rohwerte Berechnungslimits** erlaubt es dir, das Minimum und Maximum der aufgenommenen Rohwerte zu bestimmen:
+  - die hier eingesetzten Analogsensoren können einen Wert zwischen 0 und 1023 darstellen. Das bedeutet aber nicht automatisch, dass sie immer bis 0 runter oder bis 1023 hoch messen werden.
+  - du kannst deinen Analogsensor [[kalibrieren|Analogsensorkalibration]] und dann dort deine Werte eintragen
+  - es gibt außerdem die Möglichkeit eine Autokalibration zu aktivieren. Was das bedeutet und wie es funktioniert ist [[hier|automatische Kalibrierung]] erklärt.
 
-4) Mehrere Sensoren: Jeder sensorrelevante Abschnitt wiederholt die oben genannten Felder für unterschiedliche physische oder virtuelle Sensoren (z. B. Lichtstärke, Bodenfeuchte).
+## DHT-Sensor
 
-5) Bedienungs- und Fehlerhinweise
-- Speicher- und Validierungsfehler: Felder zeigen Fehlerstatus an (z. B. ungültige Werte, fehlende Berechtigungen).
-- Fehlercodes: Bei Messfehlern wird ein Fehlercode angezeigt; Logging mittels Debug-Einstellungen hilft bei der Ursachenanalyse.
-- RAM/Performance: Häufige Messintervalle und aktives Debugging erhöhen Speicher- und CPU-Last.
+<img width="898" height="798" alt="image" src="https://github.com/user-attachments/assets/922ed0d5-64b4-4e5c-9f06-3171c01322f1" />
 
-6) Empfehlungen
-- Vor dem Aktivieren von Autokalibrierung: Erst manuell Kalibrieren und prüfen, dass Rohwerte innerhalb erwarteter Bereiche liegen.
-- Schwellenwerte: Zuerst konservative Werte setzen, beobachten und dann feinjustieren.
-- Backup: Konfiguration immer exportieren bevor größere Änderungen (z. B. Reset, Firmware-Update).
-
-7) Kurze Checkliste für typische Aufgaben
-- Sensor hinzufügen/umbenennen: Sensorname eintragen → Speichern → optional messen.
-- Schwellen anpassen: Werte ändern → Speichern → reale Messung beobachten.
-- Autokalibrierung testen: Aktivieren → mehrere Messungen durchführen → prüfen ob Min/Max plausibel sind → ggf. deaktivieren.
-
+Der DHT Sensor gibt immer die korrekten Messwerte aus und muss nicht kalibriert werden. Er hat die gleichen Einstellmöglichkeiten wie die Analogsensoren, ihm fehlt nur die Boxen zu den Rohwerten, weil diese nicht benötigt werden.
