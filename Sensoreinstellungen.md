@@ -2,7 +2,7 @@
 
 <img alt="Einstellung: Gesicht der Blume" src="https://github.com/user-attachments/assets/fe78efe5-ebd3-4a0b-ade5-34f4e73ca91b" />
 
-- Zweck: Wähle den Sensor, der das "Gesicht der Blume" auf der Startseite steuert.
+- Hier wählst du den Sensor, der das "Gesicht der Blume" auf der Startseite steuert.
 - Du kannst alle verfügbaren Sensoren dafür auswählen.
 
 ## LED-Ampel Einstellungen
