@@ -1,11 +1,18 @@
-## Gesicht der Blume (Auswahl)
-- Zweck: Wähle den Sensor, der das "Gesicht der Blume" auf der Startseite steuert (visuelle Anzeige).
-- Eingabe: Dropdown mit verfügbaren Sensoren. Auswahl wirkt sofort nach dem Speichern der Einstellungen.
+## Gesicht der Blume
+
+<img alt="Einstellung: Gesicht der Blume" src="https://github.com/user-attachments/assets/fe78efe5-ebd3-4a0b-ade5-34f4e73ca91b" />
+
+- Zweck: Wähle den Sensor, der das "Gesicht der Blume" auf der Startseite steuert.
+- Du kannst alle verfügbaren Sensoren dafür auswählen.
 
 ## LED-Ampel Einstellungen
-- LED-Ampel Modus: Auswahlfeld mit mehreren Modi (z. B. komplette Anzeige, nur ausgewählte Messung, aus).
-- Ausgewählte Messung: Dropdown, welches die spezifische Messung auswählt, die im Ampelmodus gezeigt werden soll.
-- Hinweise: Bei Änderung gilt die Einstellung nach Speichern; die LED-Anzeige wird entsprechend der aktuellen Messwerte aktualisiert.
+
+<img alt="LED-Ampel Einstellungen" src="https://github.com/user-attachments/assets/4c1b10ce-ba38-4a0d-a910-2b28761650cb" />
+
+- LED-Ampel Modus: Auswahlfeld mit den verschiedenen Modi der LED-Ampel:
+  - **Modus 0: LED Ampel aus** -- deine LED Ampel ist deaktiviert
+  - **Modus 1: Alle Messungen anzeigen** -- deine LED Ampel zeigt den Status des Sensors, der gerade auf dem Display angezeigt wird. Wenn der Sensor auf dem Display wechselt, wechselt auch die Anzeige der LED Ampel
+  - **Modus 2: Nur ausgewählte Messung anzeigen** -- deine LED Ampel zeigt immer den Status der von dir darunter ausgewählten Messung an.
 
 3) Sensor-Konfiguration (pro Sensorblock)
 Jeder Sensorblock enthält die wichtigsten Konfigurationsfelder:
