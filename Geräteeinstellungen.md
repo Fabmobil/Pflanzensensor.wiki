@@ -11,7 +11,7 @@ Die Admin-Seite gliedert sich in folgende Bereiche:
 
 ## Systemeinstellungen
 
-<img width="1133" height="645" alt="image" src="https://github.com/user-attachments/assets/40965ff6-e04c-4944-ba8b-b59e85aa260a" />
+<img alt="Systemeinstellungen" src="https://github.com/user-attachments/assets/40965ff6-e04c-4944-ba8b-b59e85aa260a" />
 
 - **Gerätename**: Anzeige- und Konfigurationsname des Geräts. Wird z. B. für den Access Point-Name und den Namen in der Wolke verwendet. 
 - **Administrator-Passwort**: Neues Passwort eingeben, wiederholen und speichern. Schützt Admin-Funktionen vor unbefugten Zugriffen.
