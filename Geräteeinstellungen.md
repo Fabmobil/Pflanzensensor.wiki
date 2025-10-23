@@ -3,10 +3,10 @@ Diese Dokumentation erklärt die Admin-Seite des Pflanzensensors kompakt und üb
 ## Übersicht
 Die Admin-Seite gliedert sich in folgende Bereiche:
 - [[Systemeinstellungen|Geräteeinstellungen#systemeinstellungen]]
-- Systemaktionen
-- WiFi-Einstellungen
-- Systeminformationen
-- Debug-Einstellungen
+- [[Systemaktionen|Geräteeinstellungen#systemaktionen]]
+- [[WiFi-Einstellungen|Geräteeinstellungen#wifi-einstellungen]]
+- [[Systeminformationen|Geräteeinstellungen#systeminformationen]]
+- [[Debug-Einstellungen|Geräteeinstellungen#debug-einstellungen]]
 - Navigation / Footer
 
 ## Systemeinstellungen
