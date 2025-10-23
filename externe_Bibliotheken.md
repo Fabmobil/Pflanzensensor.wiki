@@ -7,4 +7,4 @@ Folgende Bibliotheken werden verwendet. PlatformIO kümmert sich automatisch dar
 * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library)
 * [Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306)
 * [WebSockets](https://github.com/Links2004/arduinoWebSockets)
-* [NTPClient](https://github.com/arduino-libraries/NTPClient) |
+* [NTPClient](https://github.com/arduino-libraries/NTPClient)
