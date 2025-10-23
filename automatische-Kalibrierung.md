@@ -67,8 +67,7 @@ Nach Ablauf **einer Halbwertszeit** hat sich der Unterschied zwischen gespeicher
 
 ## 📊 Visualisierung
 
-![alt](url)
-<img width="1124" height="539" alt="Visualisierung automatische Kalibrierung" src="https://github.com/user-attachments/assets/e6149425-db35-4378-a942-656782c0687c" />
+<img alt="Visualisierung automatische Kalibrierung" src="https://github.com/user-attachments/assets/e6149425-db35-4378-a942-656782c0687c" />
 
 - **🔵 Blaue Linie:** Aktuelle Messwerte des Sensors
 - **🟢 Grüne Linie:** Minimum (feuchtester Wert) - springt sofort nach unten bei neuen Tiefstwerten, wandert sonst langsam nach oben
