@@ -1,4 +1,5 @@
-Diese Dokumentation erklärt die Admin-Seite des Pflanzensensors kompakt und übersichtlich. Ziel ist, die wichtigsten Bereiche, Bedienelemente und ihr Verhalten verständlich zu beschreiben.
+> [!tip]
+> Diese Dokumentation erklärt die Admin-Seite des Pflanzensensors kompakt und übersichtlich. Ziel ist, die wichtigsten Bereiche, Bedienelemente und ihr Verhalten verständlich zu beschreiben.
 
 ## Übersicht
 Die Admin-Seite gliedert sich in folgende Bereiche:
