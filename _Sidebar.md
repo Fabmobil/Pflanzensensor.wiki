@@ -9,4 +9,4 @@
   - [[Schaltplan]]
   - [[PCB]]
   - [[mehr Sensoren|Erweiterungen]]
-- [[externe_Bibliotheken]]
+- [[verwendete externe Bibliotheken|externe_Bibliotheken]]
