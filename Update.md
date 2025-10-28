@@ -1,5 +1,10 @@
 # Update
 
+> [!tip]
+> Es gibt zwei Wege die Firmware des Pflanzensensors zu aktualisieren: über den Webbrowser und WLAN und über USB Kabel und platform.io. Beide Wege sind hier beschrieben.
+
+## Update über Webinterface
+
 > [!important]
 > Beim Überspielen des Dateisystems (`littlefs.bin`) werden alle deine Einstellungen überschrieben. Wenn du nur die Firmware (`firmware.bin`) überspielst, passiert das nicht.
 > * das umfasst den Namen deines Sensors, die gespeicherten WLAN Zugangsdaten, die Sensoreinstellungen usw.
