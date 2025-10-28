@@ -12,7 +12,11 @@
 <img width="690" height="1117" alt="image" src="https://github.com/user-attachments/assets/8006b0c0-0007-441f-bc4f-93c9d7fd1c9d" />
 
 * auf dieser Seite kannst du die Software deines Pflanzensensors upgraden
-* da während des Updates alle Einstellungen überschrieben werden ist es sinnvoll, diese vorher zu sichern. Das kannst du tun, indem du die 
+* da während des Updates alle Einstellungen überschrieben werden ist es sinnvoll, diese vorher zu sichern, damit du später nicht alles neu einstellen musst. Das kannst du tun, indem du erst auf den `Einstellungen herunterladen` und dann auf den `Sensordaten herunterladen` Button klickst. Dein Browser sollte dann zwei Dateien von deinem Sensor bekommen: `config.json` und `sensors.json`.
+
+> [!important]
+> Der Pflanzensensor wird nach dem Update kurz nicht mehr in deinem WLAN sein sondern ein eigenes WLAN mit dem Namen `Fabmobil Pflanzensensor` aufmachen. Zu dem musst du dich dann verbinden, um die Einstellungen wieder herzustellen. Du solltest den Download der Einstellungen also auf einem Gerät mit WLAN machen, sonst kannst du dich später nicht mit deinem Pflanzensensor verbinden um die Daten wiederherzustellen.
+
 * neue Veröffentlichungen findest du hier auf github unter der [Releases](https://github.com/Fabmobil/Pflanzensensor/releases) Seite
   * dort musst du dir die Pflanzensensor Firmware (`firmware.bin`) und Dateisystem (`littlefs.bin`) herunterladen
 * Wenn du auf den `Durchsuchen ...` Button klickst kannst du diese Dateien auswählen und auf den Pflanzensensor überspielen
