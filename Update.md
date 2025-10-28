@@ -6,11 +6,8 @@
 ## Update über Webinterface
 
 > [!important]
-> Beim Überspielen des Dateisystems (`littlefs.bin`) werden alle deine Einstellungen überschrieben. Wenn du nur die Firmware (`firmware.bin`) überspielst, passiert das nicht.
-> * das umfasst den Namen deines Sensors, die gespeicherten WLAN Zugangsdaten, die Sensoreinstellungen usw.
-> * wenn du nicht alles neu einstellen möchtest kannst du vor dem Upgrade des Filessystems deine Einstellungen speichern indem du auf `Einstellungen herunterladen` und `Sensordaten herunterladen` klickst.
-> * Nach dem Update kannst du auf der [[Geräteeinstellungen]]-Seite deine heruntergeladenen Konfigurationsdateien wieder hochladen und deine Einstellungen so wiederherstellen
-> * Allerdings hat der Sensor nach dem Update keine WLAN Informationen mehr und wird deshalb sein eigenes, offenes WLAN aufmachen. Es heißt "Fabmobil Pflanzensensor". Du musst dich zu ihm verbinden um dann die Einstellungsseite öffnen zu können. Ihre URL ist immer [http://192.168.4.1/admin](http://192.168.4.1/admin). Falls du das Adminpasswort geändert hast wurde das auch zurück gesetzt. Es lautet jetzt `Fabmobil`.
+> Beim Überspielen des Dateisystems (`littlefs.bin`) werden alle deine Einstellungen überschrieben: Sensorname, WLAN Zugangsdaten, Einstellungen für Sensoren usw. 
+> Lies dir diese Anleitung bis zum Ende durch damit du verstehst, wie du das vermeiden kannst.
 
 <img width="690" height="1117" alt="image" src="https://github.com/user-attachments/assets/8006b0c0-0007-441f-bc4f-93c9d7fd1c9d" />
 
@@ -18,4 +15,7 @@
 * neue Veröffentlichungen findest du hier auf github unter der [Releases](https://github.com/Fabmobil/Pflanzensensor/releases) Seite
   * dort musst du dir die Pflanzensensor Firmware (`firmware.bin`) und Dateisystem (`littlefs.bin`) herunterladen
 * Wenn du auf den `Durchsuchen ...` Button klickst kannst du diese Dateien auswählen und auf den Pflanzensensor überspielen
-  * Das geht nur mit einer Datei gleichzeitig und dauert etwa 1min. Du musst also ggfs. beide Dateien hintereinander überspielen. Die Reihenfolge spielt keine Rolle.
+  * Das geht nur mit einer Datei gleichzeitig und dauert etwa 1min. Du musst also beide Dateien hintereinander überspielen. Die Reihenfolge spielt keine Rolle.
+> * wenn du nicht alles neu einstellen möchtest kannst du vor dem Upgrade des Filessystems deine Einstellungen speichern indem du auf `Einstellungen herunterladen` und `Sensordaten herunterladen` klickst.
+> * Nach dem Update kannst du auf der [[Geräteeinstellungen]]-Seite deine heruntergeladenen Konfigurationsdateien wieder hochladen und deine Einstellungen so wiederherstellen
+> * Allerdings hat der Sensor nach dem Update keine WLAN Informationen mehr und wird deshalb sein eigenes, offenes WLAN aufmachen. Es heißt "Fabmobil Pflanzensensor". Du musst dich zu ihm verbinden um dann die Einstellungsseite öffnen zu können. Ihre URL ist immer [http://192.168.4.1/admin](http://192.168.4.1/admin). Falls du das Adminpasswort geändert hast wurde das auch zurück gesetzt. Es lautet jetzt `Fabmobil`.
