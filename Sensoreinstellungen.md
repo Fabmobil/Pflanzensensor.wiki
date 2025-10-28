@@ -37,7 +37,7 @@ Die Analogsensorbox ist in verschiedene Bereiche unterteilt:
     - auf der Unterseite der Skala wird der letzte Messwert und das bisher gemessene Minimum und Maximum dargestellt
 - **Rohwerte Berechnungslimits** erlaubt es dir, das Minimum und Maximum der aufgenommenen Rohwerte zu bestimmen:
   - die hier eingesetzten Analogsensoren können einen Wert zwischen 0 und 1023 darstellen. Das bedeutet aber nicht automatisch, dass sie immer bis 0 runter oder bis 1023 hoch messen werden.
-  - du kannst deinen Analogsensor [[kalibrieren|automatische-Kalibrierung]] und dann dort deine Werte eintragen
+  - du kannst deinen Analogsensor mit nasser und feuchter Erde kalibrieren und dann dort deine Werte eintragen
   - es gibt außerdem die Möglichkeit eine Autokalibration zu aktivieren. Was das bedeutet und wie es funktioniert ist [[hier|automatische-Kalibrierung]] erklärt.
 
 ## DHT-Sensor
