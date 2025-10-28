@@ -87,11 +87,13 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 
 ### Firmware kompilieren und überspielen
 
-* Finde den PlatformIO Reiter in VSCode und dort den `default` Ordner (mit kleinem D)
+* Finde den PlatformIO Reiter in VSCode und dort den `default` Ordner (mit kleinem D): 
+<img alt="PlatformIO in VSCode" src="https://github.com/user-attachments/assets/96fc2c2a-8f8d-4029-8453-3f877b29661e" />
+
 * Führe nacheinander folgende zwei Schritte aus:
   1. `Upload`: kompiliert den Code und überspielt ihn auf den Sensor. Das kann, wenn du es das erste Mal machst, ein paar Minuten dauern
   2. `Upload Filesystem Image`: überspielt das Dateisystem. Dabei gehen alle deine Einstellungen verloren.
 * Starte deinen Pflanzensensor neu und überprüfe, ob alles noch funktioniert
-* Gegegebenenfalls kannst du die vorher heruntergeladene `config.json` und `sensors.json` auch wieder hochladen um deine (Sensor)Einstellungen wieder herzustellen. Wie das geht steht hier
+* Gegegebenenfalls kannst du die vorher heruntergeladene `config.json` und `sensors.json` auch wieder hochladen um deine (Sensor)Einstellungen wieder herzustellen. Wie das geht steht [hier](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#einstellungen-wiederherstellen)
 
 :tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
