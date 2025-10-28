@@ -55,3 +55,21 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 > [!tip]
 > Falls beim Update über das Webinterface etwas schief ging oder du technisch tiefer einsteigen möchtest kannst du deine Pflanzensensorsoftware auch per USB Kabel und VSCode überspielen. Das ist hier beschrieben.
 
+### VSCode und platformio installieren
+
+* lade dir [Visual Studio Code](https://code.visualstudio.com/) herunter und installiere es
+* finde in VSCode den Erweiterungsmarktplatz, suche dort nach der [PlatformIO IDE](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide) und installiere sie
+
+### Pflanzensensor Quellcode herunterladen
+
+* Lade dir den aktuellen Quellcode der Pflanzensensorfirmware von der [Github Releases](https://github.com/Fabmobil/Pflanzensensor/releases) Seite herunter und entpacke ihn
+* öffne den entpackten Ordner in VSCode
+
+> [!tip]
+> Wenn du die PlatformIO IDE Erweiterung installiert hast sollte diese die [platformio.ini](https://github.com/Fabmobil/Pflanzensensor/blob/main/platformio.ini) automatisch erkennen und die [[benötigten Bibliotheken|externe_Bibliotheken]] und alles weitere für dich herunterladen. Beim ersten Mal kann das einige Minuten dauern.
+
+### Einstellungen anpassen
+
+* Finde die [config_example.h](https://github.com/Fabmobil/Pflanzensensor/blob/main/Pflanzensensor/src/configs/config_example.h) Datei im `Pflanzensensor/src/configs` Unterverzeichnis
+* Nenne sie in `config_pflanzensensor.h` um
+* Öffne sie in VSCode. Du kannst hier allerlei Einstellungen anpassen und zB. den Namen, das Adminpasswort oder die gespeicherten WLAN Zugangsdaten anpassen
