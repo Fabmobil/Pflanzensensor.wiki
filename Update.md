@@ -7,11 +7,12 @@
 
 > [!important]
 > Beim Überspielen des Dateisystems (`littlefs.bin`) werden alle deine Einstellungen überschrieben: Sensorname, WLAN Zugangsdaten, Einstellungen für Sensoren usw. 
-> Lies dir diese Anleitung bis zum Ende durch damit du verstehst, wie du das vermeiden kannst.
+> Lies dir diese Anleitung bis zum Ende durch damit du verstehst, wie du das vermeiden kannst!
 
 <img width="690" height="1117" alt="image" src="https://github.com/user-attachments/assets/8006b0c0-0007-441f-bc4f-93c9d7fd1c9d" />
 
 * auf dieser Seite kannst du die Software deines Pflanzensensors upgraden
+* da während des Updates alle Einstellungen überschrieben werden ist es sinnvoll, diese vorher zu sichern. Das kannst du tun, indem du die 
 * neue Veröffentlichungen findest du hier auf github unter der [Releases](https://github.com/Fabmobil/Pflanzensensor/releases) Seite
   * dort musst du dir die Pflanzensensor Firmware (`firmware.bin`) und Dateisystem (`littlefs.bin`) herunterladen
 * Wenn du auf den `Durchsuchen ...` Button klickst kannst du diese Dateien auswählen und auf den Pflanzensensor überspielen
