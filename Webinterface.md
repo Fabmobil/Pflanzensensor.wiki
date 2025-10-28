@@ -45,5 +45,6 @@ Folgende Dinge sind zu erkennen:
     - [[Displayeinstellungen]]
     - [[Update]]seite
 <img alt="Administrationsmenü" src="https://github.com/user-attachments/assets/fb101dc1-bd0b-4cd7-b6dd-55d9f66fada3" />
+
 - Wenn das Administrationsmenü nicht aktiv ist siehst du unten rechts im Erdhaufen einige Informationen zu deinem Pflanzensensor: 
 <img alt="Pflanzensensor Systeminformationen" src="https://github.com/user-attachments/assets/a0c4a589-fe82-40a6-835b-df73ad9d8fce" />
