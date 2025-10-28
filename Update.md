@@ -53,6 +53,15 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 > [!tip]
 > Falls beim Update über das Webinterface etwas schief ging oder du technisch tiefer einsteigen möchtest kannst du deine Pflanzensensorsoftware auch per USB Kabel und VSCode überspielen. Das ist hier beschrieben.
 
+### Einstellungen sichern
+
+* Sichere deine Einstellungen über den Update Bereich des Webinterfaces deines Pflanzensensors:
+* klicke auf den `Einstellungen herunterladen` und dann auf den `Sensordaten herunterladen` Button. 
+* Dein Browser sollte dann zwei Dateien von deinem Sensor bekommen: `config.json` und `sensors.json`.
+
+> [!important]
+> Falls du nicht wie unter Einstellungen anpassen beschrieben die Einstellungen in der Konfigurationsdatei vor dem Kompilieren änderst wird der Pflanzensensor nach dem Update nicht mehr in deinem WLAN sein sondern ein eigenes WLAN mit dem Namen `Fabmobil Pflanzensensor` aufmachen. Zu dem musst du dich dann verbinden, um die Einstellungen wieder herzustellen. Du solltest den Download der Einstellungen ggfs. auf einem Gerät mit WLAN machen, sonst kannst du dich nach dem Update nicht mit deinem Pflanzensensor verbinden um deine Einstellungen wiederherzustellen.
+
 ### VSCode und platformio installieren
 
 * lade dir [Visual Studio Code](https://code.visualstudio.com/) herunter und installiere es
@@ -70,4 +79,19 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 
 * Finde die [config_example.h](https://github.com/Fabmobil/Pflanzensensor/blob/main/Pflanzensensor/src/configs/config_example.h) Datei im `Pflanzensensor/src/configs` Unterverzeichnis
 * Nenne sie in `config_pflanzensensor.h` um
-* Öffne sie in VSCode. Du kannst hier allerlei Einstellungen anpassen und zB. den Namen, das Adminpasswort oder die gespeicherten WLAN Zugangsdaten anpassen
+* Öffne sie in VSCode. Du kannst hier allerlei Einstellungen anpassen und zB. den Namen, das Adminpasswort oder die gespeicherten WLAN Zugangsdaten anpassen. Die wichtigsten Einstellungen sind:
+  * `DEVICE_NAME` ist der Name deines Sensors (und auch des WLANs welches er anbietet, falls keine anderen WLANs eingespeichert sind oder diese nicht erreichbar sind)
+  * `ADMIN_PASSWORD` ist das Adminpasswort des Webinterfaces
+  * `WIFI_SSID_[1,2,3]` und `WIFI_PASSWORD_[1,2,3]` sind die drei unterschiedlichen WLANs zu denen sich der Pflanzensensor versucht zu verbinden
+  * `MEASUREMENT_INTERVAL` ist das Messintervall in Sekunden
+
+### Firmware kompilieren und überspielen
+
+* Finde den PlatformIO Reiter in VSCode und dort den `default` Ordner (mit kleinem D)
+* Führe nacheinander folgende zwei Schritte aus:
+  1. `Upload`: kompiliert den Code und überspielt ihn auf den Sensor. Das kann, wenn du es das erste Mal machst, ein paar Minuten dauern
+  2. `Upload Filesystem Image`: überspielt das Dateisystem. Dabei gehen alle deine Einstellungen verloren.
+* Starte deinen Pflanzensensor neu und überprüfe, ob alles noch funktioniert
+* Gegegebenenfalls kannst du die vorher heruntergeladene `config.json` und `sensors.json` auch wieder hochladen um deine (Sensor)Einstellungen wieder herzustellen. Wie das geht steht hier
+
+:tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
