@@ -1,21 +1,15 @@
-Wenn 
-- das Wifimodul aktiviert ist
-- korrekte WLAN-Anmeldedaten eingegeben wurden oder
-- der Pflanzensenor im Accesspointmodus läuft
-bietet das Gerät ein Webinterface an.
+Dein Pflanzensensor bietet eine Webseite an mit deren Hilfe du:
+- die Sensordaten abgelesen,
+- die Sensoren kalibrieren,
+- verschiedene Einstellungen verändern,
+- das Gerät aktualisieren und
+- dir die Logs des Sensors im Browser ansehen kannst.
 
-Mit Hilfe dieses Interfaces können
-- die Sensordaten abgelesen werden
-- die Sensoren kalibriert werden
-- Schwellwerte für den Webhook und die LED Ampel eingestellt werden
-- verschiedene andere Einstellungen verändert werden.
-
-Das Webinterface wird in einem Browser auf einem Gerät im selben (W)LAN geöffnet. Dafür wird die IP des Pflanzensensors benötigt. Diese wird beim Start des Gerätes auf der seriellen Schnittstelle und auf dem Display ausgegeben (und sollte sich eigentlich nicht ändern so lange der Sensor im gleichen Netzwerk bleibt). Falls du verpasst hast, die IP abzulesen, kannst du das Gerät neu starten in dem du den Reset Knopf auf dem ESP8266 drückst oder die Stromverbindung kurz unterbrichst und den Sensor so neu startest.
-
-![image](https://github.com/user-attachments/assets/91852705-50ad-43c6-b5e8-fe35560f903c)
+Die Website wird in einem Browser auf einem Gerät im selben (W)LAN geöffnet. Dafür wird die IP des Pflanzensensors benötigt. Diese wird regelmäßig auf dem Display des Sensors angezeigt und sollte sich eigentlich nicht ändern so lange der Sensor im gleichen Netzwerk bleibt. 
 
 > [!TIP]
-> Der verwendete ESP8266 ist nicht sonderlich schnell. Manchmal dauert das Laden der Seite etwas, ab und an kann es sogar abbrechen. In dem Fall lade die Seite einfach noch mal neu.
+> Der verwendete ESP8266 ist nicht sonderlich schnell und hat sehr wenig Speicher. Manchmal dauert das Laden der Seite etwas, ab und an kann es sogar abbrechen. In dem Fall lade die Seite einfach noch mal neu bzw. starte deinen Sensor neu:
+![image](https://github.com/user-attachments/assets/91852705-50ad-43c6-b5e8-fe35560f903c)
 
 # Startseite
 
@@ -26,10 +20,15 @@ Die Startseite deines Sensors erreichst du, in dem du die IP deines Sensors in d
 
 Die Startseite des Pflanzensensors sieht in etwa so aus:
 
-![image](https://github.com/user-attachments/assets/5352d00a-b10e-474e-835f-b52c23181911)
+<img alt="webinterface" src="https://github.com/user-attachments/assets/71321c6b-6bd0-4829-a01f-30e55173c688" />
+
 
 Folgende Dinge sind zu erkennen:
-- Alle aktivierten Sensoren werden angezeigt und der Messwert wird grün, gelb oder rot hinterlegt, je nachdem in welchem Bereich sich der Messwert befindet
+- Alle aktivierten Sensoren werden als Blatt der Blume angezeigt. 
+  - Je nachdem wie der Status des Sensors ist (grün, gelb, rot) sieht das Blatt entsprechend aus: <img alt="Sensor grün" src="https://github.com/user-attachments/assets/af47e10e-bf88-4ff1-bdae-7c4c109c8646" /><img alt="Sensor gelb" src="https://github.com/user-attachments/assets/7d81ac55-7444-4b13-bc03-499218b9a869" /><img alt="Sensor rot" src="https://github.com/user-attachments/assets/eb26e1a7-646d-47e2-baef-8b9357479ff9" />
+
+
+
 - Ist ein Alarm für einen Sensor aktiviert, wird hinter dem Sensornamen ein Alarmsymbol (
 ![image](https://github.com/user-attachments/assets/feb2434c-8719-408f-8552-33b643192f32)) angezeigt
 - ganz unten befinden sich Links zur Adminseite, diesem Github repository hier und der Fabmobil Homepage.
