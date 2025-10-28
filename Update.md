@@ -27,8 +27,8 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 <img alt="image" src="https://github.com/user-attachments/assets/7039ff41-96e7-4523-a560-c2a06ac61e8d" />
 
 * Vergleiche die Version deines Sensors mit der aktuellsten Version auf der [Releases](https://github.com/Fabmobil/Pflanzensensor/releases/latest) Seite hier auf Github.
-  * Wenn du schon die aktuellste Version hast, brauchst du auch nichts zu aktualieren.
-  * Ansosnten lade dir von dort die neueste Pflanzensensor Firmware (`firmware.bin`) und das dazugehörige Dateisystem (`littlefs.bin`) herunter: 
+  * Wenn du schon die aktuellste Version hast, brauchst du auch nichts zu aktualisieren.
+  * Ansonsten lade dir von dort die neueste Pflanzensensor Firmware (`firmware.bin`) und das dazugehörige Dateisystem (`littlefs.bin`) herunter: 
 <img width="960" height="470" alt="image" src="https://github.com/user-attachments/assets/40287252-1b18-466d-aa63-a10fa24ba6a7" />
 
 ### Firmware updaten
