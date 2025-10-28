@@ -9,4 +9,5 @@
   - [[Schaltplan]]
   - [[PCB]]
   - [[mehr Sensoren|Erweiterungen]]
+- [[Update|Aktualisierung der Firmware]]
 - [[verwendete externe Bibliotheken|externe_Bibliotheken]]
