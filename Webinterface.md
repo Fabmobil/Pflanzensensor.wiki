@@ -27,10 +27,15 @@ Folgende Dinge sind zu erkennen:
 - Die Blüte der Blume hat ein Gesicht und ist fröhlich bis traurig, je nachdem in welchem Bereich sich der Sensor befindet, [der für das Gesicht ausgewertet wird](https://github.com/Fabmobil/Pflanzensensor/wiki/Sensoreinstellungen#gesicht-der-blume)
 - Alle aktivierten Sensoren werden als Blatt der Blume angezeigt. 
   - Je nachdem wie der Status des Sensors ist (grün, gelb, rot) sieht das Blatt entsprechend aus: <img alt="Sensor grün" src="https://github.com/user-attachments/assets/af47e10e-bf88-4ff1-bdae-7c4c109c8646" /><img alt="Sensor gelb" src="https://github.com/user-attachments/assets/7d81ac55-7444-4b13-bc03-499218b9a869" /><img alt="Sensor rot" src="https://github.com/user-attachments/assets/eb26e1a7-646d-47e2-baef-8b9357479ff9" />
+
 - jeder Sensor zeigt folgende Werte an:
   - seinen Namen
   - den letzten Messwert
   - die vergangene Zeit seit der letzten Messung und das Messintervall
+
+> [!TIP]
+> Die Messwerte deiner Sensoren aktualisieren sich automatisch nach einer neuen Messung. Du musst die Seite nicht manuell neu laden!
+
 - Unten im "Erdhaufen" befindet sich links das Navigationsmenü.
   - Du befindest dich momentan  auf der Startseite. 
   - über `LOGS` kommst du zur Anzeige der Logdateien deines Sensors
@@ -42,6 +47,3 @@ Folgende Dinge sind zu erkennen:
 <img alt="Administrationsmenü" src="https://github.com/user-attachments/assets/fb101dc1-bd0b-4cd7-b6dd-55d9f66fada3" />
 - Wenn das Administrationsmenü nicht aktiv ist siehst du unten rechts im Erdhaufen einige Informationen zu deinem Pflanzensensor: 
 <img alt="Pflanzensensor Systeminformationen" src="https://github.com/user-attachments/assets/a0c4a589-fe82-40a6-835b-df73ad9d8fce" />
-
-> [!TIP]
-> Die Messwerte deiner Sensoren aktualisieren sich automatisch nach einer neuen Messung. Du musst die Seite nicht manuell neu laden!
