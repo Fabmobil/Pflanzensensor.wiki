@@ -1,6 +1,6 @@
 # Externe Bibliotheken
 
-Folgende Bibliotheken werden verwendet. PlatformIO kümmert sich automatisch darum sie herunterzuladen und aktuell zu halten. Du kannst das in der platformio.ini nachlesen.
+Folgende Bibliotheken werden verwendet. PlatformIO kümmert sich automatisch darum sie herunterzuladen und aktuell zu halten. Du kannst das in der [platformio.ini](https://github.com/Fabmobil/Pflanzensensor/blob/main/platformio.ini) nachlesen.
 
 * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library)
 * [Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306)
