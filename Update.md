@@ -87,8 +87,9 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 
 ### Firmware kompilieren und überspielen
 
+* Schließe den Pflanzensensor per USB an deinen Computer an. Achtung: du musst zum Daten überspielen den MicroUSB Stecker am ESP8266 verwenden. Der USB-C Stecker an der Leiterplatte dient nur der Stromversorgung und kann keine Daten überspielen.
 * Finde den PlatformIO Reiter in VSCode und dort den `default` Ordner (mit kleinem D): 
-<img alt="PlatformIO in VSCode" src="https://github.com/user-attachments/assets/96fc2c2a-8f8d-4029-8453-3f877b29661e" />
+<img alt="PlatformIO in VSCode" src="https://github.com/user-attachments/assets/bfc349d9-0e03-47cb-9aba-d269f563731b" />
 
 * Führe nacheinander folgende zwei Schritte aus:
   1. `Upload`: kompiliert den Code und überspielt ihn auf den Sensor. Das kann, wenn du es das erste Mal machst, ein paar Minuten dauern
