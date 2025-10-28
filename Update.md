@@ -73,7 +73,7 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 * öffne den entpackten Ordner in VSCode
 
 > [!tip]
-> Wenn du die PlatformIO IDE Erweiterung installiert hast sollte diese die [platformio.ini](https://github.com/Fabmobil/Pflanzensensor/blob/main/platformio.ini) automatisch erkennen und die [[benötigten Bibliotheken|externe_Bibliotheken]] und alles weitere für dich herunterladen. Beim ersten Mal kann das einige Minuten dauern.
+> Wenn du die PlatformIO IDE Erweiterung installiert hast sollte diese die [platformio.ini](https://github.com/Fabmobil/Pflanzensensor/blob/main/platformio.ini) automatisch erkennen und die [[benötigten Bibliotheken|externe_Bibliotheken]] und alles weitere für dich herunterladen. Beim ersten Mal kann das, je nach Geschwindigkeit deiner Internetverbindung, einige Minuten dauern.
 
 ### Einstellungen anpassen
 
@@ -95,6 +95,6 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
   1. `Upload`: kompiliert den Code und überspielt ihn auf den Sensor. Das kann, wenn du es das erste Mal machst, ein paar Minuten dauern
   2. `Upload Filesystem Image`: überspielt das Dateisystem. Dabei gehen alle deine Einstellungen verloren.
 * Starte deinen Pflanzensensor neu und überprüfe, ob alles noch funktioniert
-* Gegegebenenfalls kannst du die vorher heruntergeladene `config.json` und `sensors.json` auch wieder hochladen um deine (Sensor)Einstellungen wieder herzustellen. Wie das geht steht [hier](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#einstellungen-wiederherstellen)
+* Gegegebenenfalls kannst du die vorher heruntergeladene `config.json` und `sensors.json` auch wieder hochladen um deine (Sensor)Einstellungen wiederherzustellen. Wie das geht steht [hier](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#einstellungen-wiederherstellen)
 
 :tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
