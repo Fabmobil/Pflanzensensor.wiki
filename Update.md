@@ -1,7 +1,7 @@
 # Update
 
 > [!tip]
-> Es gibt zwei Wege die Firmware des Pflanzensensors zu aktualisieren: über den Webbrowser und WLAN und über USB Kabel und platform.io und VSCode. Beide Wege sind hier beschrieben.
+> Es gibt zwei Wege die Firmware des Pflanzensensors zu aktualisieren: über den [Webbrowser und WLAN](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#update-%C3%BCber-webinterface) und über USB Kabel und platform.io und VSCode. Beide Wege sind hier beschrieben.
 
 ## Update über Webinterface
 
