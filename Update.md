@@ -5,7 +5,7 @@
 
 ## Update über Webinterface
 
-<img alt="image" src="https://github.com/user-attachments/assets/2f1f4240-75b8-47bb-9e39-05159caec678" />
+<img alt="image" src="https://github.com/user-attachments/assets/f148a280-0ed7-4681-9952-4d6940ba99ac" />
 
 Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier ist beschrieben, wie das funktioniert.
 
