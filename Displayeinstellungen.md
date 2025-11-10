@@ -1,10 +1,11 @@
 # Display Einstellungen
 
-<img alt="Display Einstellungen" src="https://github.com/user-attachments/assets/56fb9b9a-8e70-4142-adca-81281f7a47de" />
+<img alt="Display Einstellungen" src="https://github.com/user-attachments/assets/a43f8e6e-06e6-48dd-978b-849876d8a3f6" />
 
 * hier kannst du einstellen, welche Displayseiten dein Pflanzensensor anzeigen soll und welche nicht:
+  * die IP Adresse deines Sensors und Informationen zur Version und dem verbundenen WLAN
+  * QR-Code zum Scannen der IP Adresse deines Sensors anzeigen
   * Datum und Uhrzeit
-  * die IP Adresse deines Sensors inklusive QR-Code
   * das Fabmobil Logo
   * das Blumenbild
 * außerdem ist es möglich, die Anzeigedauer der einzelnen Displayseiten einzustellen.
