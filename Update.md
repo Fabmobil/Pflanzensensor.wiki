@@ -5,20 +5,20 @@
 
 ## Update über Webinterface
 
-<img width="690" height="1117" alt="image" src="https://github.com/user-attachments/assets/8006b0c0-0007-441f-bc4f-93c9d7fd1c9d" />
+<img alt="image" src="https://github.com/user-attachments/assets/2f1f4240-75b8-47bb-9e39-05159caec678" />
 
 Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier ist beschrieben, wie das funktioniert.
 
-> [!important]
-> Während des Updates werden alle deine Einstellungen überschrieben: Sensorname, WLAN Zugangsdaten, Adminpasswort, Einstellungen für Sensoren usw. 
-> Lies dir diese Anleitung bis zum Ende durch damit du verstehst, wie du vermeiden kannst, alles neu einstellen zu müssen!
-
 ### Einstellungen sichern
 
-* Sichere deine Einstellungen indem du erst auf den `Einstellungen herunterladen` und dann auf den `Sensordaten herunterladen` Button klickst. * Dein Browser sollte dann zwei Dateien von deinem Sensor bekommen: `config.json` und `sensors.json`.
+> [!tip]
+> Eigentlich sichert der Pflanzensensor alle Einstellungen und stellt sie nach dem Update von allein wieder her. Falls aber etwas unvorhergesehenes schief geht kann es sein, dass das nicht funktioniert. In diesem Fall ist ein Backup deiner Konfiguration nützlich, denn so vermeidest du das du alles neu einstellen musst sondern kannst, falls etwas schief ging, deine gesicherten Einstellungen wieder herstellen.
+
+* Sichere deine Einstellungen indem du auf den `Konfiguration herunterladen` Button klickst. 
+* Dein Browser sollte eine `config.json`-Datei von deinem Sensor bekommen
 
 > [!important]
-> Der Pflanzensensor wird nach dem Update kurz nicht mehr in deinem WLAN sein sondern ein eigenes WLAN mit dem Namen `Fabmobil Pflanzensensor` aufmachen. Zu dem musst du dich dann verbinden, um die Einstellungen wieder herzustellen. Du solltest den Download der Einstellungen also auf einem Gerät mit WLAN machen, sonst kannst du dich nach dem Update nicht mit deinem Pflanzensensor verbinden um deine Einstellungen wiederherzustellen.
+> Falls beim Update oder dem automatischen Wiederherstellen der Konfigurationsdateien etwas schief geht wird dein Pflanzensensor nach dem Update nicht mehr in deinem WLAN sein sondern ein eigenes WLAN mit dem Namen `Fabmobil Pflanzensensor` aufmachen. Du musst dich dann zu diesem WLAN verbinden um die Einstellungen wieder herzustellen zu können. Du solltest den Download der Einstellungen also auf einem Gerät mit WLAN machen, sonst kannst du dich nach dem Update nicht mit deinem Pflanzensensor verbinden um deine Einstellungen wiederherzustellen. Die IP Adresse des Pflanzensensors, wenn er ein eigenes WLAN aufgemacht hat, ist dann immer `192.168.4.1`.
 
 ### Neue Version herunterladen
 
@@ -27,26 +27,35 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 
 * Wenn du schon die aktuellste Version hast, brauchst du auch nichts zu aktualisieren.
 * Ansonsten lade dir von dort die neueste Pflanzensensor Firmware (`firmware.bin`) und das dazugehörige Dateisystem (`littlefs.bin`) herunter: 
-<img width="960" height="470" alt="image" src="https://github.com/user-attachments/assets/40287252-1b18-466d-aa63-a10fa24ba6a7" />
+<img alt="image" src="https://github.com/user-attachments/assets/40287252-1b18-466d-aa63-a10fa24ba6a7" />
 
 ### Firmware updaten
+
+> [!warning]
+> Die Reihenfolge des Überspielens der beiden Dateien ist wichtig. Stelle sicher, dass du immer zuerst die `firmware.bin` und erst danach die `littlefs.bin` überspielst!
 
 * Jetzt kannst du auf der Update Seite des Pflanzensensors auf den `Durchsuchen ...` Button klicken. Wähle dann `firmware.bin` aus. Das Update dauert etwa 1-2 Minuten.
 * Wenn dein Pflanzensensor neu gestartet hat musst du noch einmal auf die Updateseite deines Pflanzensensors gehen. Klicke noch einmal auf `Durchsuchen ...` und wähle diesmal `littlefs.bin` aus. Auch hier dauert das Update etwa 1-2 Minuten
 
-### Einstellungen wiederherstellen
+:tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
 
-* Durch das Update wurden deine Einstellungen überschrieben und dein Pflanzensensor hat u.a. seine WLAN Einstellungen und seinen Namen vergessen.
-* Er wird ein eigenes WLAN aufmachen mit dem Namen `Fabmobil Pflanzensensor`. Verbinde dich zu diesem. Falls du eine Warnung bekommst, dass das WLAN keine Verbindung zum Internet hast kannst du diese ignorieren.
+### Einstellungen wiederherstellen im Fehlerfall
+
+> [!warning]
+> Das Wiederherstellen der Einstellungen nach dem Update geschieht eigentlich automatisch und du musst dich darum nicht kümmern. Diese Anleitung ist nur für den Notfall wenn etwas schief gegangen sein sollte.
+
+> [!tip]
+> Falls du vor dem Update deine Konfigurationsdateien nicht heruntergeladen hast wie oben beschrieben kannst du sie auch nicht wiederherstellen. In dem Fall musst du alle Einstellungen manuell wieder neu konfigurieren.
+
+* Wenn beim wiederherstellen der Einstellungen etwas schief ging wird dein Pflanzenssensor u.a. seine WLAN Einstellungen und seinen Namen vergessen haben.
+* Er wird dann ein eigenes WLAN aufmachen mit dem Namen `Fabmobil Pflanzensensor`. Verbinde dich zu diesem. Falls du eine Warnung bekommst, dass dieses WLAN keine Verbindung zum Internet hat, kannst du diese ignorieren.
 * Gehe auf die [[Geräteeinstellungen]] Seite deines Pflanzensensors. Sie sollte unter [http://192.168.4.1/admin](http://192.168.4.1/admin) erreichbar sein. 
 
 > [!tip]
-> Falls du dein Adminpasswort geändert hattest, hat der Pflanzensensor das auch vergessen. Falls du nach einem Login gefragt wirst ist der Benutzername `admin` und das Passwort `Fabmobil`. 
+> Falls du dein Adminpasswort geändert hattest, hat der Pflanzensensor das auch vergessen. Falls du nach einem Login gefragt wirst ist der Benutzername `admin` (kleines "a" am Anfang!) und das Passwort `Fabmobil` (großes "F" am Anfang!).
 
-* Auf der Geräteeinstellungsseite kannst du jetzt die heruntergeladenen Konfigurationsdateien `config.json` und `sensors.json` wieder hochladen und so deine Einstellungen wiederherstellen: <img alt="Systemaktionen" src="https://github.com/user-attachments/assets/326a7036-3981-4ef9-ba4f-01ba005e2e68" />
-* Danach starte den Sensor neu und er sollte sich wieder unter altem Namen und mit alten Einstellungen mit deinem WLAN verbinden.
-
-:tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
+* Auf der Geräteeinstellungsseite kannst du jetzt die heruntergeladene Konfigurationsdatei `config.json` wieder hochladen und so deine Einstellungen wiederherstellen: <img alt="Systemaktionen" src="https://github.com/user-attachments/assets/326a7036-3981-4ef9-ba4f-01ba005e2e68" />
+* Danach startet den Sensor neu und er sollte sich wieder unter altem Namen und mit alten Einstellungen mit deinem WLAN verbinden.
 
 ## Update über USB Kabel und VSCode
 
