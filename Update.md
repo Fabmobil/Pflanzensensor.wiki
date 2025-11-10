@@ -54,7 +54,8 @@ Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier is
 > [!tip]
 > Falls du dein Adminpasswort geändert hattest, hat der Pflanzensensor das auch vergessen. Falls du nach einem Login gefragt wirst ist der Benutzername `admin` (kleines "a" am Anfang!) und das Passwort `Fabmobil` (großes "F" am Anfang!).
 
-* Auf der Geräteeinstellungsseite kannst du jetzt die heruntergeladene Konfigurationsdatei `config.json` wieder hochladen und so deine Einstellungen wiederherstellen: <img alt="Systemaktionen" src="https://github.com/user-attachments/assets/326a7036-3981-4ef9-ba4f-01ba005e2e68" />
+* Auf der Geräteeinstellungsseite kannst du jetzt die heruntergeladene Konfigurationsdatei `config.json` wieder hochladen und so deine Einstellungen wiederherstellen: <img alt="Systemaktionen" src="https://github.com/user-attachments/assets/af0d2ae0-90c5-4061-a7e6-e81e98ff621b" />
+
 * Danach startet den Sensor neu und er sollte sich wieder unter altem Namen und mit alten Einstellungen mit deinem WLAN verbinden.
 
 ## Update über USB Kabel und VSCode
