@@ -19,13 +19,13 @@ Die Seite mit den Geräteeinstellungen gliedert sich in folgende Bereiche:
 
 ## Systemaktionen
 
-<img alt="Systemaktionen" src="https://github.com/user-attachments/assets/326a7036-3981-4ef9-ba4f-01ba005e2e68" />
+<img alt="Systemaktionen" src="https://github.com/user-attachments/assets/9f9cdcee-c49e-4e5d-9fcc-eb2614d78999" />
+
 
 - **Einstellungen zurücksetzen**: Setzt Konfigurationen auf Werkseinstellungen zurück. Alle benutzerdefinierten Einstellungen gehen verloren.
 - **Neustart durchführen**: Sofortiger Neustart des Geräts.
-- **Einstellungen herunterladen**: Geräteeinstellungen als JSON-Datei herunterladen (als Backup und vor Updates).
-- **Sensordaten herunterladen**: Sensoreinstellungen herunterladen (als Backup und vor Updates).
-- **Einstellungen oder Sensordaten hochladen**: Upload einer Geräteeinstellungs- oder Sensordatei. Über "Durchsuchen..." können `settings.json` oder `sensors.json` von deinem Gerät ausgewählt und hochgeladen werden.
+- **Konfiguration herunterladen**: Geräteeinstellungen als JSON-Datei herunterladen (als Backup und vor Updates).
+- **Konfiguration hochladen**: Geräteeinstellungen hochladen und wieder einspielen.
 
 ***
 
