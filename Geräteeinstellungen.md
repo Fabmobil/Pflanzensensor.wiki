@@ -53,6 +53,9 @@ Zeigt den aktuellen Status des Geräts an (für Diagnose und Monitoring):
 <img alt="Log Einstellungen" src="https://github.com/user-attachments/assets/9909c4ad-4ea5-4eb2-a613-d801c4d5f5b4" />
 
 - **Logs in Datei speichern** aktiviert das speichern der Gerätelogs auf dem ESP8266.
-- **Debug-Kanäle**: Einzelne Bereiche (z. B. RAM, Messzyklus, Sensor, Display, WebSocket) separat aktivieren/ deaktivieren.
+- **Debug-Kanäle**: Einzelne Bereiche (z. B. RAM, Messzyklus, Sensor, Display, WebSocket, Mail) separat aktivieren/ deaktivieren.
 - **Log-Level**: Globales Logging-Level: DEBUG, INFO, WARN, ERROR.
 - der **Log herunterladen** Button erscheint erst, wenn `Logs in Datei speichern` aktiviert ist. Dann kann damit das Log heruntergeladen werden.
+
+> [!NOTE]
+> `Logs in Datei speichern` braucht Platz im Speicher des Sensors. Die [[Chronik]] merkt sich dann weniger Stunden. Schalte es am besten wieder aus, wenn du es nicht mehr brauchst.

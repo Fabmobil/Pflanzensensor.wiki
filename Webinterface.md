@@ -1,7 +1,9 @@
 Dein Pflanzensensor bietet eine Webseite an mit deren Hilfe du:
 - die Sensordaten abgelesen,
+- den Verlauf der Messwerte als Diagramm ansehen,
 - die Sensoren kalibrieren,
 - verschiedene Einstellungen verändern,
+- dir Mails schicken lassen, wenn es der Pflanze schlecht geht,
 - das Gerät aktualisieren und
 - dir die Logs des Sensors im Browser ansehen kannst.
 
@@ -14,6 +16,11 @@ Die Website wird in einem Browser auf einem Gerät im selben (W)LAN geöffnet. D
 # Startseite
 
 Die Startseite deines Sensors erreichst du, in dem du die IP deines Sensors in deinem Browser eingibst: `http://IP-DEINES-SENSORS`
+
+> [!TIP]
+> Einfacher geht es über den Namen: dein Sensor meldet sich im Netzwerk als `http://GERÄTENAME.local`. Heißt er „Frameclaw PS", tippst du `http://frameclaw-ps.local` – Leerzeichen werden zu Bindestrichen, Großbuchstaben klein, Umlaute ausgeschrieben („Grüner Balkon" wird zu `gruener-balkon.local`). Die IP musst du dir dann nicht merken, und sie darf sich auch ändern.
+>
+> Das klappt unter Windows, macOS, Linux und iOS ohne Zusatzsoftware. Bei Android hängt es vom Gerät ab – dort nimmst du weiter die IP. Wenn du deinen Sensor umbenennst, ändert sich auch der Name im Netzwerk, sofort und ohne Neustart.
 
 > [!IMPORTANT] 
 > Der Pflanzensensor unterstützt kein SSL. Stelle sicher, dass du `http://IP-DEINES-SENSORS` und nicht `https://IP-DEINES-SENSORS` aufrufst
@@ -34,16 +41,21 @@ Folgende Dinge sind zu erkennen:
   - die vergangene Zeit seit der letzten Messung und das Messintervall
 
 > [!TIP]
+> Tipp auf ein Blatt, dann misst dieser Sensor sofort neu – du musst nicht auf das nächste Messintervall warten. Kommt ein neuer Wert an, wackelt das Blatt kurz. So siehst du auch aus dem Augenwinkel, dass sich etwas getan hat.
+
+> [!TIP]
 > Die Messwerte deiner Sensoren aktualisieren sich automatisch nach einer neuen Messung. Du musst die Seite nicht manuell neu laden!
 
 - Unten im "Erdhaufen" befindet sich links das Navigationsmenü.
   - Du befindest dich momentan  auf der Startseite. 
-  - über `LOGS` kommst du zur Anzeige der Logdateien deines Sensors
+  - über `CHRONIK` siehst du den [[Verlauf deiner Messwerte als Diagramm|Chronik]]
+  - über `LOGS` kommst du zur [[Anzeige der Logs deines Sensors|Logs]]
   - ein Klick auf `ADMIN` öffnet rechts im Erdhaufen das Administrationsmenü mit Links zu folgenden Bereichen, welche in eigenen Wikiseiten erklärt sind:
     - [[Geräteeinstellungen]]
     - [[Sensoreinstellungen]]
     - [[Displayeinstellungen]]
-    - [[Update]]seite
+    - [[E-Mail]]
+    - [[Update]]
 <img alt="Administrationsmenü" src="https://github.com/user-attachments/assets/fb101dc1-bd0b-4cd7-b6dd-55d9f66fada3" />
 
 - Wenn das Administrationsmenü nicht aktiv ist siehst du unten rechts im Erdhaufen einige Informationen zu deinem Pflanzensensor: 
