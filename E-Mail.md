@@ -38,12 +38,15 @@ Dein Sensor kann dir schreiben, wenn es deiner Pflanze schlecht geht. Ein eigene
 >
 > | Meldung | Woran es liegt |
 > |---|---|
-> | `connection failed` | Der Sensor erreicht den Mailbot nicht – Adresse falsch oder kein Internet. |
+> | `Verbindungsaufbau zum Mailbot fehlgeschlagen` | Der Sensor erreicht den Mailbot nicht – Adresse falsch oder kein Internet. |
 > | `Mailbot lehnte ab (401)` | Geräte-ID oder Geheimschlüssel stimmen nicht. |
 > | `Mailbot lehnte ab (403)` | Der Schlüssel gehört zu einem anderen Sensor. Jeder Sensor braucht seinen eigenen. |
 > | `Mailbot lehnte ab (429)` | Tageslimit erreicht, morgen geht es weiter. |
 > | `Mailbot lehnte ab (500)` | Am Mailbot klemmt etwas – da kannst du nichts machen, meld dich beim Fabmobil. |
-> | `Mailtext zu lang` | Deine Vorlage passt nicht mehr in eine Mail, siehe [[Mailtexte]]. |
+> | `Zu lang für den Mailbot` | Deine Vorlage passt nicht mehr in eine Mail, siehe [[Mailtexte]]. |
+
+> [!NOTE]
+> Du gibst einen Workshop und richtest mehrere Sensoren ein? Dann ist [[Mail im Workshop]] die Seite für dich.
 
 ## Und was steht drin?
 

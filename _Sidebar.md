@@ -15,3 +15,4 @@
   - [[mehr Sensoren|Erweiterungen]]
 - [[Aktualisierung der Firmware|Update]]
 - [[verwendete externe Bibliotheken|externe_Bibliotheken]]
+- [[Mail im Workshop]]
