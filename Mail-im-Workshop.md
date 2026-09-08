@@ -21,7 +21,7 @@ Daraus folgt das Wichtigste für dich: **jeder Sensor braucht seine eigenen Zuga
 - Unter https://pflanzensensormailbot.fabmobil.org/admin/ anmelden (das Passwort steht im Wiki auf der Passwortseite).
 - Im Adminpanel unter „Neues Gerät anlegen":
 
-<img width="1873" height="1097" alt="Bildschirmfoto vom 2026-09-08 14-58-55" src="https://github.com/user-attachments/assets/3fb8d9e9-a328-4cd4-b384-f996deac63cd" />
+<img alt="Bildschirmfoto vom 2026-09-08 14-58-55" src="https://github.com/user-attachments/assets/3fb8d9e9-a328-4cd4-b384-f996deac63cd" />
 
 - **Label**: nur für **dich** in der Geräteliste des Adminpanels – in der Mail taucht es nicht auf. Nimm etwas, mit dem du den Sensor in der Liste wiederfindest, „Tisch 3" oder „Sensor 07". Am besten denselben Namen, den du auch dem Sensor gibst, dann passen Liste und Postfach zusammen.
 - **Tageslimit**: Vorgabe sind 20 Mails. Für einen Workshop, in dem viel ausprobiert wird, setz es lieber auf **50**. Im Panel lässt es sich nachträglich nicht ändern – dann bleibt nur, das Gerät neu anzulegen.
