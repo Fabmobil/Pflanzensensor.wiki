@@ -21,7 +21,7 @@ Daraus folgt das Wichtigste für dich: **jeder Sensor braucht seine eigenen Zuga
 - Unter https://pflanzensensormailbot.fabmobil.org/admin/ anmelden (das Passwort steht im Wiki auf der Passwortseite).
 - Im Adminpanel unter „Neues Gerät anlegen":
 
-<!-- Screenshot: Adminpanel des Mailbots, Formular "Neues Gerät anlegen" -->
+<img width="1873" height="1097" alt="Bildschirmfoto vom 2026-09-08 14-58-55" src="https://github.com/user-attachments/assets/3fb8d9e9-a328-4cd4-b384-f996deac63cd" />
 
 - **Label**: nur für **dich** in der Geräteliste des Adminpanels – in der Mail taucht es nicht auf. Nimm etwas, mit dem du den Sensor in der Liste wiederfindest, „Tisch 3" oder „Sensor 07". Am besten denselben Namen, den du auch dem Sensor gibst, dann passen Liste und Postfach zusammen.
 - **Tageslimit**: Vorgabe sind 20 Mails. Für einen Workshop, in dem viel ausprobiert wird, setz es lieber auf **50**. Im Panel lässt es sich nachträglich nicht ändern – dann bleibt nur, das Gerät neu anzulegen.
@@ -33,10 +33,8 @@ Nach dem Anlegen zeigt die Seite **Geräte-ID und Geheimschlüssel**. Die Gerät
 
 ## Einen Sensor einrichten
 
-<!-- Screenshot: Mailseite des Sensors mit ausgefülltem Abschnitt "Zugang" -->
-
 1. **Gerätename vergeben** unter [[Geräteeinstellungen]]. Der Name muss eindeutig sein: er landet im Netzwerk als `name.local`, und bei zwei „Pflanzensensor" im selben WLAN erwischt man den falschen. Er steht außerdem **im Betreff jeder Mail**, als `[Name] 🌱 ist wieder wach!` – im Postfach ist damit auf einen Blick klar, welcher Sensor sich meldet.
-2. Auf der Seite **E-Mail**: `Mailversand einschalten` anhaken.
+2. Auf der Seite [[E-Mail]]: `Mailversand einschalten` anhaken.
 3. **Mailbot-Adresse** steht schon drin – so lassen.
 4. **Geräte-ID** und **Geheimschlüssel** aus deiner Liste eintragen. Der Schlüssel wird nie wieder angezeigt; das Feld zeigt danach nur noch „gespeichert – leer lassen zum Behalten".
 5. **Empfängeradresse**: im Zweifel erst mal deine eigene. Die Teilnehmenden tragen später ihre ein.
