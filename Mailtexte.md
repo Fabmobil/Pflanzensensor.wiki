@@ -6,6 +6,14 @@ Die Mails deines Sensors gehören dir – Text, Emojis und Farben kannst du komp
 
 Oben wählst du, welche Mail du bearbeitest: 🌱 **Startmeldung**, 🚨 **Warnung**, 🪴 **Lebenszeichen**. Der vierte Reiter 🎨 **Design** ist für das Aussehen aller drei.
 
+## Betreff
+
+Der **Name deines Sensors steht automatisch vorn**, in eckigen Klammern. Schreibst du als Betreff `🌱 ist wieder wach!`, kommt im Postfach an:
+
+> **[Grüner Balkon]** 🌱 ist wieder wach!
+
+Du musst den Namen also **nicht** selbst eintragen – ein `{geraet}` im Betreff stünde doppelt da.
+
 ## Text schreiben
 
 Im großen Feld steht einfach Text – kein HTML, keine spitzen Klammern. Drei Sachen kannst du zum Gestalten benutzen:

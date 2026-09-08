@@ -23,7 +23,7 @@ Daraus folgt das Wichtigste für dich: **jeder Sensor braucht seine eigenen Zuga
 
 <!-- Screenshot: Adminpanel des Mailbots, Formular "Neues Gerät anlegen" -->
 
-- **Label**: taucht )**im Betreff jeder Mail** auf, als `[Label] Betreff`. Nimm etwas, das den Sensor eindeutig macht – „Tisch 3" oder „Sensor 07". Am besten derselbe Name, den der Sensor auch selbst trägt.
+- **Label**: nur für **dich** in der Geräteliste des Adminpanels – in der Mail taucht es nicht auf. Nimm etwas, mit dem du den Sensor in der Liste wiederfindest, „Tisch 3" oder „Sensor 07". Am besten denselben Namen, den du auch dem Sensor gibst, dann passen Liste und Postfach zusammen.
 - **Tageslimit**: Vorgabe sind 20 Mails. Für einen Workshop, in dem viel ausprobiert wird, setz es lieber auf **50**. Im Panel lässt es sich nachträglich nicht ändern – dann bleibt nur, das Gerät neu anzulegen.
 
 Nach dem Anlegen zeigt die Seite **Geräte-ID und Geheimschlüssel**. Die Geräte-ID steht danach weiter in der Liste, der **Geheimschlüssel wird nur dieses eine Mal angezeigt** – auch du kommst später nicht mehr an ihn heran. Schreib ihn gleich mit, zusammen mit der Nummer des Sensors.
@@ -35,7 +35,7 @@ Nach dem Anlegen zeigt die Seite **Geräte-ID und Geheimschlüssel**. Die Gerät
 
 <!-- Screenshot: Mailseite des Sensors mit ausgefülltem Abschnitt "Zugang" -->
 
-1. **Gerätename vergeben** unter [[Geräteeinstellungen]]. Der Name muss eindeutig sein: er landet im Netzwerk als `name.local`, und bei zwei „Pflanzensensor" im selben WLAN erwischt man den falschen. Er steht außerdem in der Mail, wenn die Vorlage den Platzhalter `{geraet}` benutzt.
+1. **Gerätename vergeben** unter [[Geräteeinstellungen]]. Der Name muss eindeutig sein: er landet im Netzwerk als `name.local`, und bei zwei „Pflanzensensor" im selben WLAN erwischt man den falschen. Er steht außerdem **im Betreff jeder Mail**, als `[Name] 🌱 ist wieder wach!` – im Postfach ist damit auf einen Blick klar, welcher Sensor sich meldet.
 2. Auf der Seite **E-Mail**: `Mailversand einschalten` anhaken.
 3. **Mailbot-Adresse** steht schon drin – so lassen.
 4. **Geräte-ID** und **Geheimschlüssel** aus deiner Liste eintragen. Der Schlüssel wird nie wieder angezeigt; das Feld zeigt danach nur noch „gespeichert – leer lassen zum Behalten".
