@@ -1,73 +1,115 @@
 # Mailtexte
 
-Die Mails deines Sensors gehören dir – Text, Emojis und Farben kannst du komplett umbauen. Du findest die Seite unter [[E-Mail]] beim Knopf **✏️ Mailtexte bearbeiten**.
+Die Mails deines Sensors kannst du komplett selbst gestalten: Text, Emojis und Farben. Du findest die Seite unter [[E-Mail]] beim Knopf **Mailtexte bearbeiten**.
 
-<img alt="Mailtexte bearbeiten" src="bilder/mailtexte.png" width="700" />
+<img alt="Mailtexte bearbeiten" src="bilder/mailtexte.png" width="300" />
 
-Oben wählst du, welche Mail du bearbeitest: 🌱 **Startmeldung**, 🚨 **Warnung**, 🪴 **Lebenszeichen**. Der vierte Reiter 🎨 **Design** ist für das Aussehen aller drei.
+Oben wählst du aus, welche Mail du bearbeitest:
+
+- **Startmeldung** – kommt nach einem Neustart
+- **Warnung** – kommt, wenn ein Wert gelb oder rot wird
+- **Lebenszeichen** – kommt regelmäßig, auch wenn alles gut ist
+- **Design** – Farben und Schrift für alle drei Mails
+
+Neben der Überschrift steht, ob du gerade die **Standardvorlage** siehst oder schon etwas geändert hast.
 
 ## Betreff
 
-Der **Name deines Sensors steht automatisch vorn**, in eckigen Klammern. Schreibst du als Betreff `🌱 ist wieder wach!`, kommt im Postfach an:
+Der Betreff ist die Zeile, die du in deinem Postfach zuerst siehst. Der **Name deines Sensors kommt automatisch nach vorn**, in eckigen Klammern. Schreibst du als Betreff `🌱 ist wieder wach!`, kommt bei dir an:
 
 > **[Grüner Balkon]** 🌱 ist wieder wach!
 
-Du musst den Namen also **nicht** selbst eintragen – ein `{geraet}` im Betreff stünde doppelt da.
+Den Namen musst du also **nicht** selbst in den Betreff schreiben. Unter dem Feld siehst du gleich, wie der Betreff am Ende aussieht.
 
 ## Text schreiben
 
-Im großen Feld steht einfach Text – kein HTML, keine spitzen Klammern. Drei Sachen kannst du zum Gestalten benutzen:
+Ins große Feld schreibst du einfach Text. Drei Sachen kannst du zum Gestalten benutzen:
 
-| Du schreibst | Kommt raus |
+| Du schreibst | Das kommt raus |
 |---|---|
 | `# Deine Pflanze meldet sich` | eine große Überschrift |
 | `**wichtig**` | **wichtig** in fett |
-| `[Jetzt nachschauen](http://{ip})` | ein anklickbarer Link |
+| `[Jetzt nachschauen](http://{name})` | ein Link, den man antippen kann |
 
-Alles andere ist ganz normaler Text. Jede Zeile wird ein Absatz, Leerzeilen sind nur für dich zum Überblick.
-
-## Platzhalter
-
-Platzhalter sind Lücken, die dein Sensor beim Verschicken ausfüllt. Tipp einfach auf einen Knopf, dann landet er im Text.
-
-- `{geraet}` Name deines Sensors · `{ip}` seine Adresse · `{ssid}` das WLAN
-- `{neustarts}` wie oft er neu gestartet ist · `{laufzeit}` wie lange er schon läuft
-- `{datum}` und `{uhrzeit}`
-
-Die zwei bunten Knöpfe setzen eine **ganze Tabelle** ein:
-
-- `{messwerte}` – alle deine Messwerte mit 🟢🟡🔴
-- `{auffaellige}` – nur die, die gerade nicht in Ordnung sind
-
-> [!IMPORTANT]
-> Diese beiden müssen **allein in einer Zeile** stehen. Schreibst du Text daneben, bleiben sie einfach als `{messwerte}` in der Mail stehen.
+Alles andere ist ganz normaler Text. Jede Zeile wird ein eigener Absatz. Leere Zeilen sind nur für dich, damit es übersichtlich bleibt.
 
 ## Emojis
 
-Die Emoji-Knöpfe fügen das Zeichen genau dort ein, wo dein Cursor gerade steht – im Text wie im Betreff. 🌻
+Tippe auf ein Emoji, dann landet es genau da, wo dein Cursor gerade steht – im Text oder im Betreff. 🌻
+
+## Platzhalter
+
+Platzhalter sind Lücken in geschweiften Klammern. Dein Sensor füllt sie beim Verschicken aus. Tippe auf einen Platzhalter-Knopf, dann landet er im Text.
+
+| Platzhalter | Wird ersetzt durch |
+|---|---|
+| `{geraet}` | den Namen deines Sensors |
+| `{name}` | seinen Namen im Netzwerk, zum Beispiel `gruener-balkon.local` |
+| `{ip}` | seine Adresse, zum Beispiel `192.168.178.42` |
+| `{ssid}` | den Namen des WLANs |
+| `{neustarts}` | wie oft er schon neu gestartet ist |
+| `{laufzeit}` | wie lange er schon läuft |
+| `{datum}` und `{uhrzeit}` | Datum und Uhrzeit |
+
+Zwei Platzhalter setzen eine **ganze Tabelle** ein:
+
+- `{messwerte}` – alle deine Messwerte mit 🟢🟡🔴
+- `{auffaellige}` – nur die Messwerte, die gerade gelb oder rot sind
+
+> [!IMPORTANT]
+> Diese beiden müssen **allein in einer Zeile** stehen. Schreibst du noch Text dazu, bleibt in der Mail einfach `{messwerte}` stehen.
+
+## Prüfung
+
+Unter den Knöpfen prüft die Seite deinen Text. Hast du dich zum Beispiel bei einem Platzhalter vertippt oder `{messwerte}` nicht allein in eine Zeile geschrieben, steht das hier. Ist alles gut, steht dort **Keine Auffälligkeiten**.
+
+Bist du fertig, tippe auf **Speichern**.
 
 ## Vorschau
 
-Ganz unten siehst du sofort, wie deine Mail aussehen wird. Sie benutzt Beispielwerte; in echt stehen dort natürlich die Werte deiner Pflanze.
+<img alt="Vorschau der Mail" src="bilder/mailtexte-vorschau.png" width="300" />
+
+Ganz unten siehst du sofort, wie deine Mail aussehen wird. Die Vorschau benutzt Beispielwerte. In der echten Mail stehen natürlich die Werte von deiner Pflanze.
 
 ## Design
 
-<img alt="Design der Mails" src="bilder/mailtexte-design.png" width="700" />
+<img alt="Design der Mails" src="bilder/mailtexte-design.png" width="300" />
 
-Unter 🎨 **Design** stellst du Farben, Schrift und Abstände für **alle drei Mails** ein. Das ist CSS – wenn du das schon mal gemacht hast, fühlst du dich zuhause, sonst probier einfach die Farben aus und schau in der Vorschau, was passiert.
+Unter **Design** stellst du Farben, Schrift und Abstände für **alle drei Mails** ein. Das ist **CSS**, die Sprache, mit der man das Aussehen von Webseiten beschreibt. Kennst du CSS noch nicht? Kein Problem: Ändere einfach mal eine Farbe und schau in der Vorschau, was passiert.
 
-Ansprechen kannst du:
+Diese Teile der Mail kannst du gestalten:
 
-- `body` die ganze Mail · `h1` die Überschrift · `p` ein Absatz · `a` ein Link
-- `table.werte` die Werttabelle · `td.name` die Bezeichnung · `td.wert` die Zahl
+| Name | Teil der Mail |
+|---|---|
+| `body` | die ganze Mail |
+| `h1` | die Überschrift |
+| `p` | ein Absatz |
+| `a` | ein Link |
+| `table.werte` | die Tabelle mit den Messwerten |
+| `td.name` | der Name in der Tabelle |
+| `td.wert` | die Zahl in der Tabelle |
+
+Ein Beispiel: `h1 { color: green; }` macht die Überschrift grün.
 
 > [!TIP]
-> Verbaut? **Auf Standard zurücksetzen** holt den Originaltext bzw. das Originaldesign zurück. Du kannst also nichts kaputt machen.
+> Verbaut? **Auf Standard zurücksetzen** holt den Originaltext oder das Originaldesign zurück. Du kannst also nichts kaputt machen.
 
 ## Wie lang darf's sein?
 
-Über dem Textfeld zählt der Sensor mit, wie viele Bytes deine Vorlage hat. Entscheidend ist aber die **fertige Mail**: Text, Design und Werttabelle zusammen dürfen **2000 Bytes** nicht überschreiten – so viel nimmt der Mailbot an.
+Unter jedem Feld zählt die Seite mit, wie viele **Bytes** du schon benutzt hast. Ein Byte ist ungefähr ein Buchstabe. Umlaute brauchen zwei Bytes und Emojis vier.
 
-Mit den mitgelieferten Vorlagen bist du bei rund 1200 Bytes, da ist reichlich Luft. Eng wird es nur, wenn du viele Sensoren angeschlossen hast (jede Zeile in der Tabelle kostet etwa 75 Bytes) und dazu noch viel Text schreibst.
+| Feld | Höchstens |
+|---|---|
+| Betreff | 120 Bytes |
+| Text | 1600 Bytes |
+| Design | 1200 Bytes |
 
-Passt es nicht mehr, meldet der Sensor beim Versand `Mailtext zu lang` und nennt die tatsächliche Länge. Dann kürzt du den Text, machst das Design schlanker – oder nimmst `{auffaellige}` statt `{messwerte}`, das zeigt nur die Werte, die gerade nicht in Ordnung sind.
+Außerdem darf die **fertige Mail** – Text, Design und Messwert-Tabelle zusammen – nicht länger als **2000 Bytes** sein. Mehr nimmt der Mailbot nicht an.
+
+Mit den mitgelieferten Vorlagen ist noch viel Platz. Eng wird es nur, wenn du viele Sensoren angeschlossen hast (jede Zeile in der Tabelle braucht etwa 75 Bytes) und dazu sehr viel Text schreibst.
+
+Passt es nicht mehr, meldet der Sensor beim Versand `Mailtext zu lang`. Dann kannst du:
+
+- den Text kürzen,
+- das Design kürzen oder
+- `{auffaellige}` statt `{messwerte}` nehmen – dann stehen nur die Werte in der Tabelle, die gerade nicht in Ordnung sind.

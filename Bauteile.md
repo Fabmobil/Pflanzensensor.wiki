@@ -1,6 +1,6 @@
 Diese Seite ist nur relevant, wenn du den Pflanzensensor selbst nachbauen möchtest. Du kannst dir die Module des Sensors so zusammen kombinieren, wie du es brauchst. Links, Preise und Erklärungen findest du hier.
 
-Hast du einen fertigen Sensor vom Fabmobil bekommen sind schon alle Bauteile die du benötigst auf der Platine. Unter [Erweiterungen] kannst du nachlesen, welche Erweiterungen du deinem Sensor noch anbauen kannst.
+Hast du einen fertigen Sensor vom Fabmobil bekommen sind schon alle Bauteile die du benötigst auf der Platine. Unter [[Erweiterungen]] kannst du nachlesen, welche Erweiterungen du deinem Sensor noch anbauen kannst.
 
 Alle Preise wurden am 15.10.2023 recherchiert.
 
@@ -34,4 +34,4 @@ Dies ist die Basisausstattung des Pflanzensensors, diese benötigst du auf jeden
 
 ### Mehr Analogsensoren
 
-* an das Pflanzensensor PCB können noch bis zu 6 weitere Analogsensoren angeschlossen werden. Du kannst also bei sieben Pflanzen parallel die Bodenfeuchte messen. Oder bei 4 Pflanzen die Bodenfeuchte und die Lichtstärke.
+* an das Pflanzensensor PCB können noch bis zu 6 weitere Analogsensoren angeschlossen werden (siehe [[Erweiterungen]]). Du kannst also bei sieben Pflanzen parallel die Bodenfeuchte messen. Oder bei 4 Pflanzen die Bodenfeuchte und die Lichtstärke.

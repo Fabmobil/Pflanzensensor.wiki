@@ -34,11 +34,11 @@ Nach dem Anlegen zeigt die Seite **Geräte-ID und Geheimschlüssel**. Die Gerät
 ## Einen Sensor einrichten
 
 1. **Gerätename vergeben** unter [[Geräteeinstellungen]]. Der Name muss eindeutig sein: er landet im Netzwerk als `name.local`, und bei zwei „Pflanzensensor" im selben WLAN erwischt man den falschen. Er steht außerdem **im Betreff jeder Mail**, als `[Name] 🌱 ist wieder wach!` – im Postfach ist damit auf einen Blick klar, welcher Sensor sich meldet.
-2. Auf der Seite [[E-Mail]]: `Mailversand einschalten` anhaken.
+2. Auf der Seite [[E-Mail]]: `Mails verschicken` anhaken.
 3. **Mailbot-Adresse** steht schon drin – so lassen.
-4. **Geräte-ID** und **Geheimschlüssel** aus deiner Liste eintragen. Der Schlüssel wird nie wieder angezeigt; das Feld zeigt danach nur noch „gespeichert – leer lassen zum Behalten".
+4. **Geräte-ID** und **Geheimschlüssel** aus deiner Liste eintragen. Der Schlüssel wird nie wieder angezeigt; das Feld zeigt danach nur noch „(gespeichert - leer lassen = behalten)".
 5. **Empfängeradresse**: im Zweifel erst mal deine eigene. Die Teilnehmenden tragen später ihre ein.
-6. **Speichern und Testmail senden**.
+6. **Speichern und Testmail**.
 
 Das Ergebnis erscheint unten auf der Seite, nach ein paar Sekunden. Der Sensor probiert es bis zu **zwei Minuten** lang, wenn gerade zu wenig Speicher frei ist – ein „Wird gleich noch einmal versucht" ist also kein Fehler.
 
@@ -61,11 +61,15 @@ Beim ersten erfolgreichen Versand merkt sich der Mailbot die **MAC-Adresse** des
 
 Das ist Absicht: es fällt sofort auf, wenn dieselben Zugangsdaten versehentlich auf zwei Sensoren landen. Wenn du einen Sensor tauschst oder den ESP ersetzt, drück im Adminpanel bei diesem Gerät auf **MAC-Bindung zurücksetzen**. Die nächste Sendung bindet dann die neue MAC.
 
-### Serielles Flashen löscht die Zugangsdaten
+### Was die Zugangsdaten löscht
 
-`pio run -t uploadfs` über USB überschreibt das ganze Dateisystem – und damit WLAN-Zugang, Adminpasswort **und die Mailzugangsdaten**. Danach musst du Geräte-ID und Schlüssel neu eintragen, und ohne deine Liste kannst du das nicht.
+Updates lassen die Mailzugangsdaten in Ruhe – egal ob über die [[Update]]-Seite, den [[Webflasher]] oder `pio run -t upload`. Weg sind sie in diesen Fällen:
 
-Der Weg über das [[Update]]-Webinterface sichert die Einstellungen vorher und stellt sie danach wieder her. Die Firmware allein (`pio run -t upload`) ist unkritisch, die lässt das Dateisystem in Ruhe.
+- **Werksreset** unter [[Geräteeinstellungen|Geräteeinstellungen#systemaktionen]],
+- im [[Webflasher]] das Häkchen **Gerät löschen**,
+- der erste Start nach einem Umstieg von **Firmware 2.x** auf 3.
+
+Danach musst du Geräte-ID und Schlüssel neu eintragen, und ohne deine Liste kannst du das nicht.
 
 > [!IMPORTANT]
 > Die Datei `config.json` aus `Konfiguration herunterladen` enthält die Mailzugangsdaten **nicht**. Sie ist also kein Ersatz für deine Liste – aber immerhin kannst du sie bedenkenlos herumreichen.
@@ -84,31 +88,35 @@ Für Workshoptage: Startmeldung erst am Ende anschalten, oder das Limit gleich h
 
 ### Ohne Uhrzeit kein Versand
 
-Jedes Paket trägt einen Zeitstempel. Weicht er mehr als **fünf Minuten** von der Serverzeit ab, lehnt der Mailbot ab (`stale_timestamp`) – so lassen sich mitgeschnittene Pakete nicht später noch einmal einspielen. Der Sensor holt sich die Zeit beim Start per NTP; klappt das nicht, meldet er `Keine gültige NTP-Zeit verfügbar` und versucht es gar nicht erst.
+Jedes Paket trägt einen Zeitstempel. Weicht er mehr als **fünf Minuten** von der Serverzeit ab, lehnt der Mailbot ab (`stale_timestamp`) – so lassen sich mitgeschnittene Pakete nicht später noch einmal einspielen. Der Sensor holt sich die Zeit beim Start per NTP; klappt das nicht, meldet er `Keine gültige Uhrzeit` und versucht es gar nicht erst.
 
 Merkst du das erst im Workshop: Sensor neu starten, sobald das WLAN steht.
 
 ### Die Mail darf nicht zu lang werden
 
-Der Mailbot nimmt **120 Bytes Betreff** und **2000 Bytes Inhalt**. Die mitgelieferten Vorlagen liegen bei rund 1200 Bytes. Eng wird es erst, wenn jemand viel Text schreibt **und** viele Sensoren angeschlossen sind – jede Zeile der Werttabelle kostet etwa 75 Bytes. Details und Auswege stehen unter [[Mailtexte]].
+Der Mailbot nimmt **120 Bytes Betreff** und **2000 Bytes Inhalt**; im Editor sind außerdem Text (1600 Bytes) und Design (1200 Bytes) einzeln begrenzt. Die mitgelieferten Vorlagen liegen bei rund 1200 Bytes. Eng wird es erst, wenn jemand viel Text schreibt **und** viele Sensoren angeschlossen sind – jede Zeile der Werttabelle kostet etwa 75 Bytes. Details und Auswege stehen unter [[Mailtexte]].
 
 ## Fehlermeldungen
 
-Der Text steht auf der Mailseite des Sensors unter „Letzter Versand". Ausführlicher wird es, wenn du unter [[Logs]] den Kanal `Debug Mail` anschaltest.
+Der Text steht auf der Mailseite des Sensors unter „Letzter Versand". Ausführlicher wird es, wenn du unter [[Logs]] das Level `Debug` wählst und nur das Häkchen `Mail` setzt.
 
 | Meldung | Ursache | Was hilft |
 |---|---|---|
-| `Verbindungsaufbau zum Mailbot fehlgeschlagen` | Port 45480 gesperrt, kein Internet oder Adresse vertippt | Netzwerk prüfen, siehe oben |
+| `Verbindungsaufbau zum Mailbot fehlgeschlagen` | Port 45480 gesperrt, kein Internet oder Adresse vertippt | Netzwerk prüfen: ausgehend TCP-Port 45480 muss offen sein |
 | `Keine WLAN-Verbindung` | Sensor hängt im eigenen Access Point | WLAN-Zugang unter [[Geräteeinstellungen]] eintragen |
-| `Keine gültige NTP-Zeit verfügbar` | Zeit nicht synchronisiert | UDP 123 freigeben, Sensor neu starten |
-| `Mail-Konfiguration unvollständig` | ein Pflichtfeld ist leer | URL, Geräte-ID, Schlüssel, Empfänger prüfen |
+| `Keine gültige Uhrzeit` | Zeit nicht synchronisiert | UDP 123 freigeben, Sensor neu starten |
+| `Mailbot-Zugang unvollständig (…)` | URL, Geräte-ID oder Schlüssel fehlt | Felder prüfen |
+| `Empfängeradresse fehlt oder ist unbrauchbar` | Empfänger leer oder vertippt | Adresse prüfen |
+| `Mailbot-URL ungültig (nur http://)` | URL verändert | Standard `http://pflanzensensormailbot.fabmobil.org:45480` eintragen |
 | `Geräteschlüssel ungültig (nicht 32 Byte Base64)` | Schlüssel unvollständig kopiert | noch einmal aus der Liste einfügen, ohne Leerzeichen |
 | `Mailbot lehnte ab (401): invalid_token` | Geräte-ID unbekannt oder Gerät widerrufen | ID prüfen, Adminpanel prüfen |
 | `Mailbot lehnte ab (401): rejected_auth_tag` | Geheimschlüssel gehört nicht zur Geräte-ID | Schlüssel neu eintragen |
 | `Mailbot lehnte ab (401): stale_timestamp` | Uhrzeit des Sensors falsch | siehe NTP oben |
 | `Mailbot lehnte ab (403): mac_mismatch` | Zugangsdaten auf einem anderen Gerät gebunden | MAC-Bindung zurücksetzen, oder eigenes Gerät anlegen |
 | `Mailbot lehnte ab (429): rate_limit_exceeded` | Tageslimit erreicht | warten, oder Gerät mit höherem Limit neu anlegen |
+| `Mailtext zu lang: … von … Bytes` / `Betreff zu lang` | Vorlage zu lang | siehe [[Mailtexte]] |
 | `Mailbot lehnte ab (400): payload_too_large` | Vorlage zu lang | siehe [[Mailtexte]] |
+| `Wird gleich noch einmal versucht - …` | gerade zu wenig Speicher frei | kein Fehler, abwarten |
 | `Mailbot lehnte ab (500)` | Fehler beim Verschicken auf dem Server | am Gerät nicht zu beheben, beim Fabmobil melden |
 
 Im Adminpanel siehst du zu jedem Gerät außerdem, wann es zuletzt gesendet hat und wie viele Mails heute durchgingen – oft schneller als ein Blick ins Log am Sensor.

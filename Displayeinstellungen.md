@@ -1,17 +1,33 @@
-# Display Einstellungen
+# Display
 
-<img alt="Display Einstellungen" src="https://github.com/user-attachments/assets/a43f8e6e-06e6-48dd-978b-849876d8a3f6" />
+Unter `ADMIN` → **Display** stellst du ein, was der kleine Bildschirm auf deinem Sensor zeigt. Der Bildschirm zeigt nacheinander mehrere Bilder, immer im Kreis.
 
-* hier kannst du einstellen, welche Displayseiten dein Pflanzensensor anzeigen soll und welche nicht:
-  * die IP Adresse deines Sensors und Informationen zur Version und dem verbundenen WLAN
-  * QR-Code zum Scannen der IP Adresse deines Sensors anzeigen
-  * Datum und Uhrzeit
-  * das Fabmobil Logo
-  * das Blumenbild
-* außerdem ist es möglich, die Anzeigedauer der einzelnen Displayseiten einzustellen.
+<img alt="Display-Einstellungen" src="bilder/display.png" width="300" />
 
-# Messungen anzeigen
+> [!TIP]
+> Alles auf dieser Seite wird **von allein gespeichert**, sobald du etwas änderst.
 
-<img alt="Messungen anzeigen" src="https://github.com/user-attachments/assets/72abb9ec-0b7a-4a3a-b8c1-b2690211901e" />
+## Anzeige
 
-* hier kannst du einstellen, welche deiner verfügbaren Sensoren auf dem Display eingestellt werden sollen und welche nicht
+- **Dauer pro Bildschirm**: Wie viele Sekunden jedes Bild zu sehen ist, bevor das nächste kommt (1 bis 60).
+- **Uhrformat**: `24 Stunden` (zum Beispiel 15:30) oder `12 Stunden` (3:30 PM).
+
+## Bildschirme
+
+Hier wählst du aus, welche Bilder vorkommen sollen:
+
+- **Netzwerk** – Name, Adresse und WLAN deines Sensors. Praktisch, wenn du die Adresse der Webseite suchst.
+- **Uhr** – Datum und Uhrzeit. Die Uhrzeit holt sich der Sensor aus dem Internet. Kennt er sie noch nicht, lässt er die Uhr einfach weg.
+- **QR-Code zur Website** – scanne ihn mit deiner Handykamera, dann öffnet sich die Webseite deines Sensors.
+- **Blume** – das Blumenbild.
+- **Fabmobil-Logo**
+
+## Messwerte auf dem Display
+
+Hier wählst du aus, welche Messwerte auf dem Display erscheinen. Jeder Messwert bekommt ein eigenes Bild.
+
+> [!NOTE]
+> Steht der LED-Ampel-Modus unter [[Sensoreinstellungen|Sensoreinstellungen#led-ampel]] auf **Folgt dem Display**, zeigt die Ampel immer den Messwert, der gerade auf dem Display ist.
+
+> [!NOTE]
+> Sensoren ohne Display sehen diese Seite nicht im Admin-Menü.

@@ -1,110 +1,70 @@
 # Update
 
-> [!tip]
-> Es gibt zwei Wege die Firmware des Pflanzensensors zu aktualisieren: über den [Webbrowser und WLAN](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#update-%C3%BCber-webinterface) und über [USB Kabel mit Hilfe von platform.io und VSCode](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#update-%C3%BCber-usb-kabel-und-vscode). Beide Wege sind hier beschrieben.
+Die Software auf deinem Sensor heißt **Firmware**. Ab und zu gibt es eine neue Version mit Verbesserungen. Welche Version dein Sensor hat, steht unten rechts im Erdhaufen der Webseite, zum Beispiel `V 3.0.0`. Die neueste Version findest du auf der [Releases-Seite](https://github.com/Fabmobil/Pflanzensensor/releases/latest).
 
-## Update über Webinterface
+Es gibt zwei Wege für ein Update:
 
-<img alt="image" src="https://github.com/user-attachments/assets/f148a280-0ed7-4681-9952-4d6940ba99ac" />
+| | [Über die Webseite](#update-über-die-webseite) | [Mit dem Webflasher](#update-mit-dem-webflasher) |
+|---|---|---|
+| Du brauchst | Handy oder Computer im selben WLAN | Computer mit Chrome oder Edge und ein USB-Kabel |
+| Gut für | normale Updates | den ersten Start, Notfälle, Umstieg von Firmware 2 |
 
-Auf dieser Seite kannst du die Software deines Pflanzensensors upgraden. Hier ist beschrieben, wie das funktioniert.
+Bei beiden Wegen **bleiben deine Einstellungen und die Chronik erhalten**.
 
-### Einstellungen sichern
+## Update über die Webseite
 
-> [!tip]
-> Eigentlich sichert der Pflanzensensor alle Einstellungen und stellt sie nach dem Update von allein wieder her. Falls aber etwas unvorhergesehenes schief geht kann es sein, dass das nicht funktioniert. In diesem Fall ist ein Backup deiner Konfiguration nützlich, denn so vermeidest du das du alles neu einstellen musst sondern kannst, falls etwas schief ging, deine gesicherten Einstellungen wieder herstellen.
+<img alt="Update-Seite" src="bilder/update.png" width="300" />
 
-* Sichere deine Einstellungen indem du auf den `Konfiguration herunterladen` Button klickst. 
-* Dein Browser sollte eine `config.json`-Datei von deinem Sensor bekommen
+1. Lade die neue Firmware von der [Releases-Seite](https://github.com/Fabmobil/Pflanzensensor/releases/latest) herunter. Für den Pflanzensensor vom Fabmobil ist das die Datei **`pflanzensensor-esp8266.bin`**. (Hast du einen Sensor mit ESP32, nimm `pflanzensensor-esp32.bin`.)
+2. Öffne die Webseite deines Sensors und geh zu `ADMIN` → **Update**.
+3. Tippe bei **Firmware-Datei** auf **Datei auswählen** und wähle die heruntergeladene Datei aus.
+4. Tippe auf **Hochladen und installieren**.
+5. Der Balken zeigt, wie weit das Hochladen ist. Danach startet der Sensor neu. Die Seite wartet, bis er wieder da ist.
 
-> [!important]
-> Falls beim Update oder dem automatischen Wiederherstellen der Konfigurationsdateien etwas schief geht wird dein Pflanzensensor nach dem Update nicht mehr in deinem WLAN sein sondern ein eigenes WLAN mit dem Namen `Fabmobil Pflanzensensor` aufmachen. Du musst dich dann zu diesem WLAN verbinden um die Einstellungen wieder herzustellen zu können. Du solltest den Download der Einstellungen also auf einem Gerät mit WLAN machen, sonst kannst du dich nach dem Update nicht mit deinem Pflanzensensor verbinden um deine Einstellungen wiederherzustellen. Die IP Adresse des Pflanzensensors, wenn er ein eigenes WLAN aufgemacht hat, ist dann immer `192.168.4.1`.
+:tada: Fertig! Unten rechts im Erdhaufen steht jetzt die neue Version.
 
-### Neue Version herunterladen
+> [!IMPORTANT]
+> Zieh während des Updates **nicht den Stecker**! Wenn trotzdem etwas schiefgeht – zum Beispiel das WLAN abbricht –, macht das nichts: Dann läuft einfach die alte Firmware weiter, und du versuchst es noch mal.
 
-> [!tip]
-> Die Updateseite deines Pflanzensensors zeigt dir die Version der Firmware an, die installiert ist. Vergleiche die Version deines Sensors mit der aktuellsten Version auf der [Releases](https://github.com/Fabmobil/Pflanzensensor/releases/latest) Seite hier auf Github.
+> [!NOTE]
+> **Prüfsumme (MD5)** kannst du leer lassen. Für Fortgeschrittene: Auf der Releases-Seite liegt zu jeder Firmware eine Datei mit der Endung `.md5`. Trägst du die Zahl daraus ein, prüft der Sensor, ob die Datei beim Herunterladen kaputtgegangen ist.
 
-* Wenn du schon die aktuellste Version hast, brauchst du auch nichts zu aktualisieren.
-* Ansonsten lade dir von dort die neueste Pflanzensensor Firmware (`firmware.bin`) und das dazugehörige Dateisystem (`littlefs.bin`) herunter: 
-<img alt="image" src="https://github.com/user-attachments/assets/40287252-1b18-466d-aa63-a10fa24ba6a7" />
+## Update mit dem Webflasher
 
-### Firmware updaten
+Mit dem [[Webflasher]] spielst du die Firmware direkt aus dem Browser per USB-Kabel auf. Das klappt auch dann, wenn der Sensor gar nicht mehr startet oder nicht ins WLAN kommt. Wie das geht, steht auf der Seite [[Webflasher]].
 
-> [!warning]
-> Die Reihenfolge des Überspielens der beiden Dateien ist wichtig. Stelle sicher, dass du immer zuerst die `firmware.bin` und erst danach die `littlefs.bin` überspielst!
+## Umstieg von Firmware 2 auf Firmware 3
 
-* Jetzt kannst du auf der Update Seite des Pflanzensensors auf den `Durchsuchen ...` Button klicken. Wähle dann `firmware.bin` aus. Das Update dauert etwa 1-2 Minuten.
-* Wenn dein Pflanzensensor neu gestartet hat musst du noch einmal auf die Updateseite deines Pflanzensensors gehen. Klicke noch einmal auf `Durchsuchen ...` und wähle diesmal `littlefs.bin` aus. Auch hier dauert das Update etwa 1-2 Minuten
+Die Firmware 3 ist ganz neu geschrieben. Steht unten rechts im Erdhaufen eine Version, die mit `2.` anfängt, mach Folgendes:
 
-:tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
+1. **Vorher sichern:** Lade in der alten Webseite unter `ADMIN` die Konfiguration herunter. Du bekommst eine Datei `config.json`.
+2. **Neue Firmware aufspielen:** am besten mit dem [[Webflasher]].
+3. Beim ersten Start räumt die neue Firmware auf und löscht alle alten Dateien, die sie nicht mehr braucht. Deine alten Einstellungen sind danach weg.
+4. **Einstellungen zurückholen:** Lade die `config.json` unter `ADMIN` → **Einstellungen** → **Konfiguration hochladen** wieder hoch. Siehe [[Geräteeinstellungen|Geräteeinstellungen#systemaktionen]]. Stehen in der alten Datei WLAN-Passwörter, übernimmt der Sensor sie gleich mit.
 
-### Einstellungen wiederherstellen im Fehlerfall
+> [!TIP]
+> Weißt du nach dem Update nicht mehr, wie du auf deinen Sensor kommst? Wenn er dein WLAN nicht mehr kennt, macht er sein eigenes WLAN auf. Wie du dich damit verbindest, steht unter [[Loslegen]].
 
-> [!warning]
-> Das Wiederherstellen der Einstellungen nach dem Update geschieht eigentlich automatisch und du musst dich darum nicht kümmern. Diese Anleitung ist nur für den Notfall wenn etwas schief gegangen sein sollte.
+## Für Fortgeschrittene: selbst bauen mit PlatformIO
 
-> [!tip]
-> Falls du vor dem Update deine Konfigurationsdateien nicht heruntergeladen hast wie oben beschrieben kannst du sie auch nicht wiederherstellen. In dem Fall musst du alle Einstellungen manuell wieder neu konfigurieren.
+Du willst den Quellcode selbst verändern? Dann brauchst du eine Programmierumgebung.
 
-* Wenn beim wiederherstellen der Einstellungen etwas schief ging wird dein Pflanzenssensor u.a. seine WLAN Einstellungen und seinen Namen vergessen haben.
-* Er wird dann ein eigenes WLAN aufmachen mit dem Namen `Fabmobil Pflanzensensor`. Verbinde dich zu diesem. Falls du eine Warnung bekommst, dass dieses WLAN keine Verbindung zum Internet hat, kannst du diese ignorieren.
-* Gehe auf die [[Geräteeinstellungen]] Seite deines Pflanzensensors. Sie sollte unter [http://192.168.4.1/admin](http://192.168.4.1/admin) erreichbar sein. 
+1. Installiere [Visual Studio Code](https://code.visualstudio.com/) und darin die Erweiterung [PlatformIO IDE](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide).
+2. Lade den Quellcode herunter: entweder mit `git clone https://github.com/Fabmobil/Pflanzensensor.git` oder auf [GitHub](https://github.com/Fabmobil/Pflanzensensor) über **Code** → **Download ZIP**.
+3. Öffne in VSCode den Ordner **`firmware`** (nicht den ganzen Ordner `Pflanzensensor`). PlatformIO lädt dann alles herunter, was es braucht. Beim ersten Mal dauert das ein paar Minuten.
+4. Schließ den Sensor per USB an. Nimm dafür die **Micro-USB-Buchse am ESP8266**. Die USB-C-Buchse auf der Platine liefert nur Strom und kann keine Daten übertragen.
+5. Such links im PlatformIO-Reiter den Eintrag **`esp8266_pcb`** und klick dort auf **Upload**.
 
-> [!tip]
-> Falls du dein Adminpasswort geändert hattest, hat der Pflanzensensor das auch vergessen. Falls du nach einem Login gefragt wirst ist der Benutzername `admin` (kleines "a" am Anfang!) und das Passwort `Fabmobil` (großes "F" am Anfang!).
+Deine Einstellungen bleiben dabei erhalten. Die Webseite des Sensors steckt mit in der Firmware, ein extra „Dateisystem hochladen“ wie früher gibt es nicht mehr.
 
-* Auf der Geräteeinstellungsseite kannst du jetzt die heruntergeladene Konfigurationsdatei `config.json` wieder hochladen und so deine Einstellungen wiederherstellen: <img alt="Systemaktionen" src="https://github.com/user-attachments/assets/af0d2ae0-90c5-4061-a7e6-e81e98ff621b" />
+Wenn du lieber im Terminal arbeitest:
 
-* Danach startet den Sensor neu und er sollte sich wieder unter altem Namen und mit alten Einstellungen mit deinem WLAN verbinden.
+```sh
+cd firmware
+pio run -e esp8266_pcb -t upload
+```
 
-## Update über USB Kabel und VSCode
+Mehr Infos für Entwicklerinnen und Entwickler, zum Beispiel zu den Tests, stehen in der [firmware/README.md](https://github.com/Fabmobil/Pflanzensensor/blob/main/firmware/README.md).
 
-> [!tip]
-> Falls beim Update über das Webinterface etwas schief ging oder du technisch tiefer einsteigen möchtest kannst du deine Pflanzensensorsoftware auch per USB Kabel und VSCode überspielen. Das ist hier beschrieben.
-
-### Einstellungen sichern
-
-* Sichere deine Einstellungen über den Update Bereich des Webinterfaces deines Pflanzensensors:
-* klicke auf den `Einstellungen herunterladen` und dann auf den `Sensordaten herunterladen` Button. 
-* Dein Browser sollte dann zwei Dateien von deinem Sensor bekommen: `config.json` und `sensors.json`.
-
-> [!important]
-> Falls du nicht wie unter Einstellungen anpassen beschrieben die Einstellungen in der Konfigurationsdatei vor dem Kompilieren änderst wird der Pflanzensensor nach dem Update nicht mehr in deinem WLAN sein sondern ein eigenes WLAN mit dem Namen `Fabmobil Pflanzensensor` aufmachen. Zu dem musst du dich dann verbinden, um die Einstellungen wieder herzustellen. Du solltest den Download der Einstellungen ggfs. auf einem Gerät mit WLAN machen, sonst kannst du dich nach dem Update nicht mit deinem Pflanzensensor verbinden um deine Einstellungen wiederherzustellen.
-
-### VSCode und platformio installieren
-
-* lade dir [Visual Studio Code](https://code.visualstudio.com/) herunter und installiere es
-* finde in VSCode den Erweiterungsmarktplatz, suche dort nach der [PlatformIO IDE](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide) und installiere sie
-
-### Pflanzensensor Quellcode herunterladen
-
-* Lade dir den aktuellen Quellcode der Pflanzensensorfirmware von der [Github Releases](https://github.com/Fabmobil/Pflanzensensor/releases) Seite herunter und entpacke ihn
-* öffne den entpackten Ordner in VSCode
-
-> [!tip]
-> Wenn du die PlatformIO IDE Erweiterung installiert hast sollte diese die [platformio.ini](https://github.com/Fabmobil/Pflanzensensor/blob/main/platformio.ini) automatisch erkennen und die [[benötigten Bibliotheken|externe_Bibliotheken]] und alles weitere für dich herunterladen. Beim ersten Mal kann das, je nach Geschwindigkeit deiner Internetverbindung, einige Minuten dauern.
-
-### Einstellungen anpassen
-
-* Finde die [config_example.h](https://github.com/Fabmobil/Pflanzensensor/blob/main/Pflanzensensor/src/configs/config_example.h) Datei im `Pflanzensensor/src/configs` Unterverzeichnis
-* Nenne sie in `config_pflanzensensor.h` um
-* Öffne sie in VSCode. Du kannst hier allerlei Einstellungen anpassen und zB. den Namen, das Adminpasswort oder die gespeicherten WLAN Zugangsdaten anpassen. Die wichtigsten Einstellungen sind:
-  * `DEVICE_NAME` ist der Name deines Sensors (und auch des WLANs welches er anbietet, falls keine anderen WLANs eingespeichert sind oder diese nicht erreichbar sind)
-  * `ADMIN_PASSWORD` ist das Adminpasswort des Webinterfaces
-  * `WIFI_SSID_[1,2,3]` und `WIFI_PASSWORD_[1,2,3]` sind die drei unterschiedlichen WLANs zu denen sich der Pflanzensensor versucht zu verbinden
-  * `MEASUREMENT_INTERVAL` ist das Messintervall in Sekunden
-
-### Firmware kompilieren und überspielen
-
-* Schließe den Pflanzensensor per USB an deinen Computer an. Achtung: du musst zum Daten überspielen den MicroUSB Stecker am ESP8266 verwenden. Der USB-C Stecker an der Leiterplatte dient nur der Stromversorgung und kann keine Daten überspielen.
-* Finde den PlatformIO Reiter in VSCode und dort den `default` Ordner (mit kleinem D): 
-<img alt="PlatformIO in VSCode" src="https://github.com/user-attachments/assets/bfc349d9-0e03-47cb-9aba-d269f563731b" />
-
-* Führe nacheinander folgende zwei Schritte aus:
-  1. `Upload`: kompiliert den Code und überspielt ihn auf den Sensor. Das kann, wenn du es das erste Mal machst, ein paar Minuten dauern
-  2. `Upload Filesystem Image`: überspielt das Dateisystem. Dabei gehen alle deine Einstellungen verloren.
-* Starte deinen Pflanzensensor neu und überprüfe, ob alles noch funktioniert
-* Gegegebenenfalls kannst du die vorher heruntergeladene `config.json` und `sensors.json` auch wieder hochladen um deine (Sensor)Einstellungen wiederherzustellen. Wie das geht steht [hier](https://github.com/Fabmobil/Pflanzensensor/wiki/Update#einstellungen-wiederherstellen)
-
-:tada: Du hast die Software deines Pflanzensensors erfolgreich aktualisiert! :tada:
+> [!NOTE]
+> Name, WLAN und Passwort stellst du nicht mehr im Quellcode ein, sondern auf der Webseite des Sensors oder im [[Webflasher]].

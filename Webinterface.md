@@ -1,62 +1,94 @@
-Dein Pflanzensensor bietet eine Webseite an mit deren Hilfe du:
-- die Sensordaten abgelesen,
-- den Verlauf der Messwerte als Diagramm ansehen,
-- die Sensoren kalibrieren,
-- verschiedene Einstellungen verändern,
-- dir Mails schicken lassen, wenn es der Pflanze schlecht geht,
-- das Gerät aktualisieren und
-- dir die Logs des Sensors im Browser ansehen kannst.
+# Webinterface
 
-Die Website wird in einem Browser auf einem Gerät im selben (W)LAN geöffnet. Dafür wird die IP des Pflanzensensors benötigt. Diese wird regelmäßig auf dem Display des Sensors angezeigt und sollte sich eigentlich nicht ändern so lange der Sensor im gleichen Netzwerk bleibt. 
+Dein Pflanzensensor hat eine eigene Webseite. Darauf kannst du:
+
+- die Messwerte ablesen,
+- in der [[Chronik]] sehen, wie sich die Werte über die Zeit verändert haben,
+- die Sensoren einstellen,
+- dir Mails schicken lassen, wenn es deiner Pflanze schlecht geht,
+- eine neue Software aufspielen und
+- in den [[Logs]] nachlesen, was der Sensor gerade macht.
+
+Die Webseite ist für das **Handy** gemacht. Am Computer funktioniert sie aber genauso.
+
+## So kommst du zur Webseite
+
+Dein Handy muss im **selben WLAN** sein wie der Sensor. Dann tippst du in den Browser:
+
+- den **Namen** deines Sensors mit `.local` dahinter, zum Beispiel `http://fabmobil-pflanzensensor.local`, oder
+- seine **Adresse**, zum Beispiel `http://192.168.178.42`.
+
+Beides zeigt dir der Sensor auf seinem Display. Noch einfacher: Scanne den QR-Code auf dem Display mit deiner Handykamera.
 
 > [!TIP]
-> Der verwendete ESP8266 ist nicht sonderlich schnell und hat sehr wenig Speicher. Manchmal dauert das Laden der Seite etwas, ab und an kann es sogar abbrechen. In dem Fall lade die Seite einfach noch mal neu bzw. starte deinen Sensor neu:
-![image](https://github.com/user-attachments/assets/91852705-50ad-43c6-b5e8-fe35560f903c)
-
-# Startseite
-
-Die Startseite deines Sensors erreichst du, in dem du die IP deines Sensors in deinem Browser eingibst: `http://IP-DEINES-SENSORS`
-
-> [!TIP]
-> Einfacher geht es über den Namen: dein Sensor meldet sich im Netzwerk als `http://GERÄTENAME.local`. Heißt er „Frameclaw PS", tippst du `http://frameclaw-ps.local` – Leerzeichen werden zu Bindestrichen, Großbuchstaben klein, Umlaute ausgeschrieben („Grüner Balkon" wird zu `gruener-balkon.local`). Die IP musst du dir dann nicht merken, und sie darf sich auch ändern.
+> Der Name im Netzwerk wird aus dem Gerätenamen gebaut: Leerzeichen werden zu Bindestrichen, große Buchstaben zu kleinen, und aus ä, ö, ü, ß wird ae, oe, ue, ss. Aus „Grüner Balkon“ wird also `gruener-balkon.local`.
 >
-> Das klappt unter Windows, macOS, Linux und iOS ohne Zusatzsoftware. Bei Android hängt es vom Gerät ab – dort nimmst du weiter die IP. Wenn du deinen Sensor umbenennst, ändert sich auch der Name im Netzwerk, sofort und ohne Neustart.
+> Das klappt auf iPhones, Windows, Mac und Linux. Auf manchen Android-Handys geht es nicht – nimm dort die Adresse mit den Zahlen.
 
-> [!IMPORTANT] 
-> Der Pflanzensensor unterstützt kein SSL. Stelle sicher, dass du `http://IP-DEINES-SENSORS` und nicht `https://IP-DEINES-SENSORS` aufrufst
-
-Die Startseite des Pflanzensensors sieht in etwa so aus:
-
-<img alt="webinterface" src="https://github.com/user-attachments/assets/71321c6b-6bd0-4829-a01f-30e55173c688" />
-
-Folgende Dinge sind zu erkennen:
-- Ganz oben ist die Wolke mit dem Namen deines Sensors
-- Die Blüte der Blume hat ein Gesicht und ist fröhlich bis traurig, je nachdem in welchem Bereich sich der Sensor befindet, [der für das Gesicht ausgewertet wird](https://github.com/Fabmobil/Pflanzensensor/wiki/Sensoreinstellungen#gesicht-der-blume)
-- Alle aktivierten Sensoren werden als Blatt der Blume angezeigt. 
-  - Je nachdem wie der Status des Sensors ist (grün, gelb, rot) sieht das Blatt entsprechend aus: <img alt="Sensor grün" src="https://github.com/user-attachments/assets/af47e10e-bf88-4ff1-bdae-7c4c109c8646" /><img alt="Sensor gelb" src="https://github.com/user-attachments/assets/7d81ac55-7444-4b13-bc03-499218b9a869" /><img alt="Sensor rot" src="https://github.com/user-attachments/assets/eb26e1a7-646d-47e2-baef-8b9357479ff9" />
-
-- jeder Sensor zeigt folgende Werte an:
-  - seinen Namen
-  - den letzten Messwert
-  - die vergangene Zeit seit der letzten Messung und das Messintervall
+> [!IMPORTANT]
+> Schreib `http://` und **nicht** `https://`. Der Sensor ist zu klein für verschlüsselte Webseiten.
 
 > [!TIP]
-> Tipp auf ein Blatt, dann misst dieser Sensor sofort neu – du musst nicht auf das nächste Messintervall warten. Kommt ein neuer Wert an, wackelt das Blatt kurz. So siehst du auch aus dem Augenwinkel, dass sich etwas getan hat.
+> Der Sensor ist ein sehr kleiner Computer. Wenn eine Seite mal nicht lädt, warte kurz und lade sie neu.
+
+## Die Startseite
+
+<img alt="Startseite" src="bilder/startseite.png" width="300" />
+
+Das siehst du auf der Startseite:
+
+- **Oben die Wolke** mit dem Namen deines Sensors.
+- **Die Blume** hat ein Gesicht. Es lacht, wenn alles gut ist, und wird traurig, wenn es der Pflanze schlecht geht. Welcher Messwert das Gesicht steuert, stellst du unter [[Sensoreinstellungen|Sensoreinstellungen#gesicht-der-blume]] ein.
+- **Jedes Blatt** ist ein Messwert. Auf dem Blatt stehen:
+  - der Name, zum Beispiel `BODENFEUCHTE`,
+  - der letzte Messwert,
+  - der Status: **OK** (grün), **Warnung** (gelb) oder **Kritisch** (rot),
+  - in Klammern, wie lange die letzte Messung her ist und wie oft gemessen wird. `(18s/60s)` heißt: vor 18 Sekunden gemessen, gemessen wird alle 60 Sekunden.
+
+Das Blatt hat dieselbe Farbe wie sein Status. So siehst du schnell, wo es klemmt.
 
 > [!TIP]
-> Die Messwerte deiner Sensoren aktualisieren sich automatisch nach einer neuen Messung. Du musst die Seite nicht manuell neu laden!
+> **Tipp auf ein Blatt**, dann misst der Sensor sofort neu. Kommt der neue Wert an, wackelt das Blatt kurz.
 
-- Unten im "Erdhaufen" befindet sich links das Navigationsmenü.
-  - Du befindest dich momentan  auf der Startseite. 
-  - über `CHRONIK` siehst du den [[Verlauf deiner Messwerte als Diagramm|Chronik]]
-  - über `LOGS` kommst du zur [[Anzeige der Logs deines Sensors|Logs]]
-  - ein Klick auf `ADMIN` öffnet rechts im Erdhaufen das Administrationsmenü mit Links zu folgenden Bereichen, welche in eigenen Wikiseiten erklärt sind:
-    - [[Geräteeinstellungen]]
-    - [[Sensoreinstellungen]]
-    - [[Displayeinstellungen]]
-    - [[E-Mail]]
-    - [[Update]]
-<img alt="Administrationsmenü" src="https://github.com/user-attachments/assets/fb101dc1-bd0b-4cd7-b6dd-55d9f66fada3" />
+> [!TIP]
+> Die Werte erneuern sich von allein. Du musst die Seite nicht neu laden.
 
-- Wenn das Administrationsmenü nicht aktiv ist siehst du unten rechts im Erdhaufen einige Informationen zu deinem Pflanzensensor: 
-<img alt="Pflanzensensor Systeminformationen" src="https://github.com/user-attachments/assets/a0c4a589-fe82-40a6-835b-df73ad9d8fce" />
+## Der Erdhaufen unten
+
+<img alt="Erdhaufen mit Menü und Infos" src="bilder/startseite-erdhaufen.png" width="300" />
+
+Ganz unten ist der Erdhaufen. Links ist das **Menü**:
+
+- `START` – die Startseite
+- `CHRONIK` – deine Messwerte als Diagramm, siehe [[Chronik]]
+- `LOGS` – was der Sensor gerade macht, siehe [[Logs]]
+- `ADMIN` – die Einstellungen
+
+Rechts stehen ein paar Infos über deinen Sensor: Uhrzeit, WLAN, Name, Adresse, wie gut das WLAN ist (`WIFI`, je näher an 0, desto besser), wie lange er schon läuft (`UPTIME`) und wie oft er schon neu gestartet ist (`RESTARTS`). Unten rechts steht die Version der Software.
+
+## Der Admin-Bereich
+
+<img alt="Admin-Menü" src="bilder/startseite-adminmenue.png" width="300" />
+
+Tippst du auf `ADMIN`, erscheinen rechts die Einstellungsseiten. Jede hat eine eigene Wiki-Seite:
+
+- **Einstellungen** – Name, Passwort, WLAN, Neustart: [[Geräteeinstellungen]]
+- **Sensoren** – Grenzwerte, Kalibrieren, LED-Ampel: [[Sensoreinstellungen]]
+- **Display** – was der kleine Bildschirm zeigt: [[Displayeinstellungen]]
+- **E-Mail** – Mails, wenn die Pflanze Hilfe braucht: [[E-Mail]]
+- **Update** – neue Software aufspielen: [[Update]]
+- **Abmelden** – meldet dich wieder ab
+
+### Anmelden
+
+<img alt="Anmelden" src="bilder/anmelden.png" width="300" />
+
+Die Einstellungen sind mit einem **Adminpasswort** geschützt, damit nicht jede Person im WLAN deinen Sensor verstellen kann. Ab Werk ist das Passwort `Fabmobil` (mit großem F). Ändern kannst du es unter [[Geräteeinstellungen]].
+
+Du bleibst angemeldet, bis du auf **Abmelden** tippst oder der Sensor neu startet.
+
+> [!TIP]
+> Fünfmal falsch eingetippt? Dann musst du 30 Sekunden warten, bevor du es noch mal versuchen kannst.
+
+> [!NOTE]
+> Startseite, Chronik und Logs kann jede Person im WLAN ohne Passwort ansehen.
