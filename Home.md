@@ -8,10 +8,10 @@ Der Pflanzensensor ist ein kleiner Computer, der neben deiner Pflanze wohnt. Er 
 
 | Du willst … | Dann lies … |
 |---|---|
-| deinen Sensor zum ersten Mal einschalten und ins WLAN bringen | [[Loslegen]] |
-| wissen, was die Webseite deines Sensors alles kann | [[Webinterface]] |
-| eine neue Software auf deinen Sensor spielen | [[Update]] und [[Webflasher]] |
-| wissen, woraus der Sensor besteht oder noch mehr Sensoren anschließen | [[Hardware]] |
+| Deinen Sensor zum ersten Mal einschalten und ins WLAN bringen | [[Loslegen]] |
+| Wissen, was die Webseite deines Sensors alles kann | [[Webinterface]] |
+| Eine neue Software auf deinen Sensor spielen | [[Update]] und [[Webflasher]] |
+| Wissen, woraus der Sensor besteht oder noch mehr Sensoren anschließen | [[Hardware]] |
 
 > [!NOTE]
 > Rechts siehst du das Inhaltsverzeichnis mit allen Seiten. Wenn du oben auf `Pages` klickst, siehst du auch die Überschriften der Seite, auf der du gerade bist.
